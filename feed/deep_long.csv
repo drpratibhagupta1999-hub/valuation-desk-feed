@@ -1,13 +1,13 @@
 ticker,field,value,asof,source
-_META,feed_run_utc,2026-11-30T07:23:15Z,2026-11-30T07:23:15Z,publish_feed.py
-_META,tickers_ok,12,2026-11-30T07:23:15Z,publish_feed.py
+_META,feed_run_utc,2026-12-01T07:21:24Z,2026-12-01T07:21:24Z,publish_feed.py
+_META,tickers_ok,12,2026-12-01T07:21:24Z,publish_feed.py
 NVDA,name,NVIDIA Corporation,,Yahoo / SEC
 NVDA,sector,Technology,,Yahoo
 NVDA,industry,Semiconductors,,Yahoo
 NVDA,currency,USD,,Yahoo
-NVDA,price_snapshot,150.49,2026-11-27,Yahoo Finance (delayed ~15 min)
+NVDA,price_snapshot,152.55,2026-11-30,Yahoo Finance (delayed ~15 min)
 NVDA,shares_out,24100000000,,SEC cover / Yahoo
-NVDA,market_cap,3626809000000.0,2026-11-27,price x shares
+NVDA,market_cap,3676455000000.0005,2026-11-30,price x shares
 NVDA,last_fiscal_year_end,2026-01-25,2026-01-25,SEC EDGAR companyfacts (XBRL)
 NVDA,years_of_history,11,2026-01-25,SEC EDGAR companyfacts (XBRL)
 NVDA,revenue_ttm,361808000000.0,2026-10-31,Yahoo Finance trailing 12 months (newer than SEC XBRL)
@@ -41,7 +41,7 @@ NVDA,cash_and_st_investments,71565000000,2026-07-26,SEC latest balance sheet
 NVDA,total_debt,33366000000,2026-07-26,SEC latest balance sheet
 NVDA,net_cash,38199000000,2026-07-26,SEC latest balance sheet
 NVDA,net_cash_per_share,1.585021,2026-07-26,net cash / shares
-NVDA,enterprise_value,3588610000000.0,2026-07-26,mcap + debt - cash
+NVDA,enterprise_value,3638256000000.0005,2026-07-26,mcap + debt - cash
 NVDA,current_ratio,3.905264,2026-01-25,SEC EDGAR companyfacts (XBRL)
 NVDA,share_count_change_5y_total,-0.023347,2026-01-25,SEC EDGAR companyfacts (XBRL)
 NVDA,share_count_change_per_yr_5y,-0.004714,2026-01-25,SEC EDGAR companyfacts (XBRL)
@@ -49,18 +49,18 @@ NVDA,net_acquisitions_5y,2937000000,2026-01-25,SEC EDGAR companyfacts (XBRL)
 NVDA,dividends_paid_ttm,6776000000,2026-10-31,Yahoo Finance trailing 12 months (newer than SEC XBRL)
 NVDA,dividends_paid_5y,3000000000,2026-01-25,SEC EDGAR companyfacts (XBRL)
 NVDA,buybacks_5y,93364000000,2026-01-25,SEC EDGAR companyfacts (XBRL)
-NVDA,dividend_yield,0.001868,2026-10-31,TTM dividends / mcap
-NVDA,pe_ttm,16.029599,2026-11-27,computed
-NVDA,pe_5y_avg_earnings,76.570851,2026-11-27,computed
-NVDA,pe_forward,9.754564,2026-11-27,computed
-NVDA,ps_ttm,10.024126,2026-11-27,computed
-NVDA,ev_sales,9.918548,2026-11-27,computed
-NVDA,pfcf_ttm,24.386336,2026-11-27,computed
-NVDA,pfcf_5y_avg,92.289913,2026-11-27,computed
+NVDA,dividend_yield,0.001843,2026-10-31,TTM dividends / mcap
+NVDA,pe_ttm,16.249022,2026-11-30,computed
+NVDA,pe_5y_avg_earnings,77.619,2026-11-30,computed
+NVDA,pe_forward,9.875931,2026-11-30,computed
+NVDA,ps_ttm,10.161342,2026-11-30,computed
+NVDA,ev_sales,10.055764,2026-11-30,computed
+NVDA,pfcf_ttm,24.720151,2026-11-30,computed
+NVDA,pfcf_5y_avg,93.553234,2026-11-30,computed
 NVDA,piotroski_f,4,2026-01-25,"Piotroski 2000, 9/9 tests computable"
-NVDA,altman_z,48.614404,2026-01-25,Altman 1968 original weights
+NVDA,altman_z,49.216052,2026-01-25,Altman 1968 original weights
 NVDA,beneish_m,-1.15889,2026-01-25,Beneish 1999 8-var; 0 index(es) missing set to 1.0
-NVDA,p1_pe_5y,76.570851,2026-01-25,8 Pillars input (below 22.5)
+NVDA,p1_pe_5y,77.619,2026-01-25,8 Pillars input (below 22.5)
 NVDA,p1_pe_5y_pass,FAIL,2026-01-25,8 Pillars
 NVDA,p2_roic_5y,0.840183,2026-01-25,8 Pillars input (above 0.09)
 NVDA,p2_roic_5y_pass,PASS,2026-01-25,8 Pillars
@@ -74,20 +74,20 @@ NVDA,p6_rev_growth_5y,20.697631,2026-01-25,8 Pillars input (above 0.0)
 NVDA,p6_rev_growth_5y_pass,PASS,2026-01-25,8 Pillars
 NVDA,p7_ltliab_over_fcf5,0.441422,2026-01-25,8 Pillars input (below 5)
 NVDA,p7_ltliab_over_fcf5_pass,PASS,2026-01-25,8 Pillars
-NVDA,p8_pfcf_5y,92.289913,2026-01-25,8 Pillars input (below 22.5)
+NVDA,p8_pfcf_5y,93.553234,2026-01-25,8 Pillars input (below 22.5)
 NVDA,p8_pfcf_5y_pass,FAIL,2026-01-25,8 Pillars
 NVDA,pillars_passed,6/8,2026-01-25,8 Pillars (computable)
 NVDA,eps_est_current_fy,9.67246,2027-01-31,Yahoo earningsTrend
 NVDA,eps_est_next_fy,16.60528,2027-01-31,Yahoo earningsTrend
 NVDA,eps_growth_current_fy,1.0278,2027-01-31,Yahoo earningsTrend
 NVDA,eps_growth_next_fy,0.7168,2027-01-31,Yahoo earningsTrend
-NVDA,revenue_est_current_fy,423796051400,2027-01-31,Yahoo earningsTrend
-NVDA,revenue_est_next_fy,726229969860,2027-01-31,Yahoo earningsTrend
+NVDA,revenue_est_current_fy,423795862720,2027-01-31,Yahoo earningsTrend
+NVDA,revenue_est_next_fy,724979125040,2027-01-31,Yahoo earningsTrend
 NVDA,revenue_growth_current_fy,0.9626,2027-01-31,Yahoo earningsTrend
-NVDA,revenue_growth_next_fy,0.7136,2027-01-31,Yahoo earningsTrend
-NVDA,analyst_target_mean,242.4278,2027-01-31,Yahoo earningsTrend
+NVDA,revenue_growth_next_fy,0.7107,2027-01-31,Yahoo earningsTrend
+NVDA,analyst_target_mean,242.25832,2027-01-31,Yahoo earningsTrend
 NVDA,analyst_count,59,2027-01-31,Yahoo earningsTrend
-NVDA,next_earnings_date,2026-11-17,,Yahoo calendar
+NVDA,next_earnings_date,2027-02-24,,Yahoo calendar
 NVDA,ex_dividend_date,2026-12-02,,Yahoo calendar
 NVDA,institutional_pct,0.71597,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 NVDA,insider_pct,0.04036,2026-09-30,Yahoo Finance (13F filings via Yahoo)
@@ -112,13 +112,13 @@ NVDA,holder_9_pct,0.015,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 NVDA,holder_10_name,NORGES BANK,2026-06-30,Yahoo Finance (13F filings via Yahoo)
 NVDA,holder_10_pct,0.0135,2026-06-30,Yahoo Finance (13F filings via Yahoo)
 NVDA,short_pct_float,0.0132,2026-11-13,Yahoo (FINRA)
-NVDA,px_hi52,239.240005,2026-11-27,Yahoo daily closes
-NVDA,px_lo52,125.529999,2026-11-27,Yahoo daily closes
-NVDA,px_ath,239.240005,2026-11-27,Yahoo daily closes
-NVDA,px_ma50,202.277402,2026-11-27,Yahoo daily closes
-NVDA,px_ma200,202.6763,2026-11-27,Yahoo daily closes
-NVDA,px_ret30,-0.301281,2026-11-27,Yahoo daily closes
-NVDA,px_cagr5,0.367197,2026-11-27,Yahoo daily closes
+NVDA,px_hi52,239.240005,2026-11-30,Yahoo daily closes
+NVDA,px_lo52,125.529999,2026-11-30,Yahoo daily closes
+NVDA,px_ath,239.240005,2026-11-30,Yahoo daily closes
+NVDA,px_ma50,200.883002,2026-11-30,Yahoo daily closes
+NVDA,px_ma200,202.50435,2026-11-30,Yahoo daily closes
+NVDA,px_ret30,-0.254545,2026-11-30,Yahoo daily closes
+NVDA,px_cagr5,0.355176,2026-11-30,Yahoo daily closes
 NVDA,g_cash_debt_score,5.0,2026-01-25,workbook Thresholds ladder (1-5)
 NVDA,g_cash_debt_grade,A,2026-01-25,A>=4.5 B>=3.75 C>=3 D>=2
 NVDA,g_revenue_margin_score,5.0,2026-01-25,workbook Thresholds ladder (1-5)
@@ -161,16 +161,16 @@ NVDA,vm_high_exit_pfcf,20,2026-01-25,Value Model suggestion
 NVDA,vm_high_share_change,-0.009714,2026-01-25,Value Model suggestion
 NVDA,vm_high_rev_y10,1463715153241.0063,2026-01-25,Value Model suggestion
 NVDA,vm_high_fair_value,196.225632,2026-01-25,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
-NVDA,price_vs_mid_fv,0.348778,2026-11-27,price / mid fair value - 1
+NVDA,price_vs_mid_fv,0.367241,2026-11-30,price / mid fair value - 1
 NVDA,loss_maker_placeholder_margins,No,2026-01-25,Value Model
 NVDA,data_flags,TTM figures from Yahoo (as of 2026-10-31); SEC XBRL TTM was older (2026-07-26).,,desk_fetch
 MSFT,name,Microsoft Corporation,,Yahoo / SEC
 MSFT,sector,Technology,,Yahoo
 MSFT,industry,Software - Infrastructure,,Yahoo
 MSFT,currency,USD,,Yahoo
-MSFT,price_snapshot,492.85,2026-11-27,Yahoo Finance (delayed ~15 min)
+MSFT,price_snapshot,487.2,2026-11-30,Yahoo Finance (delayed ~15 min)
 MSFT,shares_out,7426194552,,SEC cover / Yahoo
-MSFT,market_cap,3659999984953.2,2026-11-27,price x shares
+MSFT,market_cap,3618041985734.4,2026-11-30,price x shares
 MSFT,last_fiscal_year_end,2026-06-30,2026-06-30,SEC EDGAR companyfacts (XBRL)
 MSFT,years_of_history,11,2026-06-30,SEC EDGAR companyfacts (XBRL)
 MSFT,revenue_ttm,346445000000,2026-09-30,SEC 10-Q roll-forward (last FY + YTD - prior YTD)
@@ -204,7 +204,7 @@ MSFT,cash_and_st_investments,64509000000,2026-09-30,SEC latest balance sheet
 MSFT,total_debt,35481000000,2026-09-30,SEC latest balance sheet
 MSFT,net_cash,29028000000,2026-09-30,SEC latest balance sheet
 MSFT,net_cash_per_share,3.908866,2026-09-30,net cash / shares
-MSFT,enterprise_value,3630971984953.2,2026-09-30,mcap + debt - cash
+MSFT,enterprise_value,3589013985734.4,2026-09-30,mcap + debt - cash
 MSFT,current_ratio,1.230327,2026-06-30,SEC EDGAR companyfacts (XBRL)
 MSFT,share_count_change_5y_total,-0.020373,2026-06-30,SEC EDGAR companyfacts (XBRL)
 MSFT,share_count_change_per_yr_5y,-0.004108,2026-06-30,SEC EDGAR companyfacts (XBRL)
@@ -212,18 +212,18 @@ MSFT,net_acquisitions_5y,0,2026-06-30,SEC EDGAR companyfacts (XBRL)
 MSFT,dividends_paid_ttm,27033000000,2026-09-30,SEC 10-Q roll-forward (last FY + YTD - prior YTD)
 MSFT,dividends_paid_5y,110233000000,2026-06-30,SEC EDGAR companyfacts (XBRL)
 MSFT,buybacks_5y,112886000000,2026-06-30,SEC EDGAR companyfacts (XBRL)
-MSFT,dividend_yield,0.007386,2026-09-30,TTM dividends / mcap
-MSFT,pe_ttm,25.660621,2026-11-27,computed
-MSFT,pe_5y_avg_earnings,39.034504,2026-11-27,computed
-MSFT,pe_forward,22.61942,2026-11-27,computed
-MSFT,ps_ttm,10.564447,2026-11-27,computed
-MSFT,ev_sales,10.480659,2026-11-27,computed
-MSFT,pfcf_ttm,61.043748,2026-11-27,computed
-MSFT,pfcf_5y_avg,54.255499,2026-11-27,computed
+MSFT,dividend_yield,0.007472,2026-09-30,TTM dividends / mcap
+MSFT,pe_ttm,25.366449,2026-11-30,computed
+MSFT,pe_5y_avg_earnings,38.587015,2026-11-30,computed
+MSFT,pe_forward,22.301697,2026-11-30,computed
+MSFT,ps_ttm,10.443337,2026-11-30,computed
+MSFT,ev_sales,10.359549,2026-11-30,computed
+MSFT,pfcf_ttm,60.343946,2026-11-30,computed
+MSFT,pfcf_5y_avg,53.633517,2026-11-30,computed
 MSFT,piotroski_f,6,2026-06-30,"Piotroski 2000, 9/9 tests computable"
-MSFT,altman_z,8.730196,2026-06-30,Altman 1968 original weights
+MSFT,altman_z,8.650526,2026-06-30,Altman 1968 original weights
 MSFT,beneish_m,-2.656892,2026-06-30,Beneish 1999 8-var; 0 index(es) missing set to 1.0
-MSFT,p1_pe_5y,39.034504,2026-06-30,8 Pillars input (below 22.5)
+MSFT,p1_pe_5y,38.587015,2026-06-30,8 Pillars input (below 22.5)
 MSFT,p1_pe_5y_pass,FAIL,2026-06-30,8 Pillars
 MSFT,p2_roic_5y,0.440149,2026-06-30,8 Pillars input (above 0.09)
 MSFT,p2_roic_5y_pass,PASS,2026-06-30,8 Pillars
@@ -237,20 +237,20 @@ MSFT,p6_rev_growth_5y,1.061093,2026-06-30,8 Pillars input (above 0.0)
 MSFT,p6_rev_growth_5y_pass,PASS,2026-06-30,8 Pillars
 MSFT,p7_ltliab_over_fcf5,2.181545,2026-06-30,8 Pillars input (below 5)
 MSFT,p7_ltliab_over_fcf5_pass,PASS,2026-06-30,8 Pillars
-MSFT,p8_pfcf_5y,54.255499,2026-06-30,8 Pillars input (below 22.5)
+MSFT,p8_pfcf_5y,53.633517,2026-06-30,8 Pillars input (below 22.5)
 MSFT,p8_pfcf_5y_pass,FAIL,2026-06-30,8 Pillars
 MSFT,pillars_passed,6/8,2026-06-30,8 Pillars (computable)
-MSFT,eps_est_current_fy,20.02857,2027-06-30,Yahoo earningsTrend
-MSFT,eps_est_next_fy,24.22781,2027-06-30,Yahoo earningsTrend
-MSFT,eps_growth_current_fy,0.1591,2027-06-30,Yahoo earningsTrend
-MSFT,eps_growth_next_fy,0.2097,2027-06-30,Yahoo earningsTrend
-MSFT,revenue_est_current_fy,395964321340,2027-06-30,Yahoo earningsTrend
-MSFT,revenue_est_next_fy,477996506320,2027-06-30,Yahoo earningsTrend
-MSFT,revenue_growth_current_fy,0.1932,2027-06-30,Yahoo earningsTrend
-MSFT,revenue_growth_next_fy,0.2072,2027-06-30,Yahoo earningsTrend
-MSFT,analyst_target_mean,637.3617,2027-06-30,Yahoo earningsTrend
+MSFT,eps_est_current_fy,20.08528,2027-06-30,Yahoo earningsTrend
+MSFT,eps_est_next_fy,24.25811,2027-06-30,Yahoo earningsTrend
+MSFT,eps_growth_current_fy,0.1623,2027-06-30,Yahoo earningsTrend
+MSFT,eps_growth_next_fy,0.2078,2027-06-30,Yahoo earningsTrend
+MSFT,revenue_est_current_fy,395981355600,2027-06-30,Yahoo earningsTrend
+MSFT,revenue_est_next_fy,478484339660,2027-06-30,Yahoo earningsTrend
+MSFT,revenue_growth_current_fy,0.1933,2027-06-30,Yahoo earningsTrend
+MSFT,revenue_growth_next_fy,0.2084,2027-06-30,Yahoo earningsTrend
+MSFT,analyst_target_mean,636.17645,2027-06-30,Yahoo earningsTrend
 MSFT,analyst_count,54,2027-06-30,Yahoo earningsTrend
-MSFT,next_earnings_date,2027-01-27,,Yahoo calendar (estimated)
+MSFT,next_earnings_date,2027-01-27,,Yahoo calendar
 MSFT,ex_dividend_date,2026-11-19,,Yahoo calendar
 MSFT,institutional_pct,0.76928,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 MSFT,insider_pct,0.00116,2026-09-30,Yahoo Finance (13F filings via Yahoo)
@@ -275,13 +275,13 @@ MSFT,holder_9_pct,0.0138,2026-06-30,Yahoo Finance (13F filings via Yahoo)
 MSFT,holder_10_name,Invesco Ltd.,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 MSFT,holder_10_pct,0.0138,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 MSFT,short_pct_float,0.009,2026-11-13,Yahoo (FINRA)
-MSFT,px_hi52,555.799988,2026-11-27,Yahoo daily closes
-MSFT,px_lo52,352.829987,2026-11-27,Yahoo daily closes
-MSFT,px_ath,555.799988,2026-11-27,Yahoo daily closes
-MSFT,px_ma50,519.453199,2026-11-27,Yahoo daily closes
-MSFT,px_ma200,445.327599,2026-11-27,Yahoo daily closes
-MSFT,px_ret30,-0.071863,2026-11-27,Yahoo daily closes
-MSFT,px_cagr5,0.083738,2026-11-27,Yahoo daily closes
+MSFT,px_hi52,555.799988,2026-11-30,Yahoo daily closes
+MSFT,px_lo52,352.829987,2026-11-30,Yahoo daily closes
+MSFT,px_ath,555.799988,2026-11-30,Yahoo daily closes
+MSFT,px_ma50,519.321599,2026-11-30,Yahoo daily closes
+MSFT,px_ma200,445.754399,2026-11-30,Yahoo daily closes
+MSFT,px_ret30,-0.066506,2026-11-30,Yahoo daily closes
+MSFT,px_cagr5,0.07674,2026-11-30,Yahoo daily closes
 MSFT,g_cash_debt_score,4.0,2026-06-30,workbook Thresholds ladder (1-5)
 MSFT,g_cash_debt_grade,B,2026-06-30,A>=4.5 B>=3.75 C>=3 D>=2
 MSFT,g_revenue_margin_score,4.5,2026-06-30,workbook Thresholds ladder (1-5)
@@ -324,16 +324,16 @@ MSFT,vm_high_exit_pfcf,20,2026-06-30,Value Model suggestion
 MSFT,vm_high_share_change,-0.009108,2026-06-30,Value Model suggestion
 MSFT,vm_high_rev_y10,915089246366.212,2026-06-30,Value Model suggestion
 MSFT,vm_high_fair_value,301.948418,2026-06-30,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
-MSFT,price_vs_mid_fv,1.533635,2026-11-27,price / mid fair value - 1
+MSFT,price_vs_mid_fv,1.504589,2026-11-30,price / mid fair value - 1
 MSFT,loss_maker_placeholder_margins,No,2026-06-30,Value Model
 MSFT,data_flags,,,desk_fetch
 MU,name,"Micron Technology, Inc.",,Yahoo / SEC
 MU,sector,Technology,,Yahoo
 MU,industry,Semiconductors,,Yahoo
 MU,currency,USD,,Yahoo
-MU,price_snapshot,646.95,2026-11-27,Yahoo Finance (delayed ~15 min)
+MU,price_snapshot,690.46,2026-11-30,Yahoo Finance (delayed ~15 min)
 MU,shares_out,1131423212,,SEC cover / Yahoo
-MU,market_cap,731974247003.4,2026-11-27,price x shares
+MU,market_cap,781202470957.52,2026-11-30,price x shares
 MU,last_fiscal_year_end,2026-09-03,2026-09-03,SEC EDGAR companyfacts (XBRL)
 MU,years_of_history,11,2026-09-03,SEC EDGAR companyfacts (XBRL)
 MU,revenue_ttm,133188000000,2026-09-03,SEC 10-Q roll-forward (last FY + YTD - prior YTD)
@@ -367,7 +367,7 @@ MU,cash_and_st_investments,43434000000,2026-09-03,SEC latest balance sheet
 MU,total_debt,5179000000,2026-09-03,SEC latest balance sheet
 MU,net_cash,38255000000,2026-09-03,SEC latest balance sheet
 MU,net_cash_per_share,33.811398,2026-09-03,net cash / shares
-MU,enterprise_value,693719247003.4,2026-09-03,mcap + debt - cash
+MU,enterprise_value,742947470957.52,2026-09-03,mcap + debt - cash
 MU,current_ratio,3.313805,2026-09-03,SEC EDGAR companyfacts (XBRL)
 MU,share_count_change_5y_total,0.001753,2026-09-03,SEC EDGAR companyfacts (XBRL)
 MU,share_count_change_per_yr_5y,0.00035,2026-09-03,SEC EDGAR companyfacts (XBRL)
@@ -375,18 +375,18 @@ MU,net_acquisitions_5y,0,2026-09-03,SEC EDGAR companyfacts (XBRL)
 MU,dividends_paid_ttm,610000000,2026-09-03,SEC 10-Q roll-forward (last FY + YTD - prior YTD)
 MU,dividends_paid_5y,2610000000,2026-09-03,SEC EDGAR companyfacts (XBRL)
 MU,buybacks_5y,3807000000,2026-09-03,SEC EDGAR companyfacts (XBRL)
-MU,dividend_yield,0.000833,2026-09-03,TTM dividends / mcap
-MU,pe_ttm,8.614604,2026-11-27,computed
-MU,pe_5y_avg_earnings,37.676253,2026-11-27,computed
-MU,pe_forward,3.544168,2026-11-27,computed
-MU,ps_ttm,5.495797,2026-11-27,computed
-MU,ev_sales,5.208572,2026-11-27,computed
-MU,pfcf_ttm,12.414128,2026-11-27,computed
-MU,pfcf_5y_avg,63.375491,2026-11-27,computed
+MU,dividend_yield,0.000781,2026-09-03,TTM dividends / mcap
+MU,pe_ttm,9.19397,2026-11-30,computed
+MU,pe_5y_avg_earnings,40.210133,2026-11-30,computed
+MU,pe_forward,3.789879,2026-11-30,computed
+MU,ps_ttm,5.865412,2026-11-30,computed
+MU,ev_sales,5.578186,2026-11-30,computed
+MU,pfcf_ttm,13.249029,2026-11-30,computed
+MU,pfcf_5y_avg,67.637749,2026-11-30,computed
 MU,piotroski_f,8,2026-09-03,"Piotroski 2000, 9/9 tests computable"
-MU,altman_z,11.321969,2026-09-03,Altman 1968 original weights
+MU,altman_z,11.835565,2026-09-03,Altman 1968 original weights
 MU,beneish_m,-0.204308,2026-09-03,Beneish 1999 8-var; 2 index(es) missing set to 1.0
-MU,p1_pe_5y,37.676253,2026-09-03,8 Pillars input (below 22.5)
+MU,p1_pe_5y,40.210133,2026-09-03,8 Pillars input (below 22.5)
 MU,p1_pe_5y_pass,FAIL,2026-09-03,8 Pillars
 MU,p2_roic_5y,0.220063,2026-09-03,8 Pillars input (above 0.09)
 MU,p2_roic_5y_pass,PASS,2026-09-03,8 Pillars
@@ -400,18 +400,18 @@ MU,p6_rev_growth_5y,3.807363,2026-09-03,8 Pillars input (above 0.0)
 MU,p6_rev_growth_5y_pass,PASS,2026-09-03,8 Pillars
 MU,p7_ltliab_over_fcf5,2.599872,2026-09-03,8 Pillars input (below 5)
 MU,p7_ltliab_over_fcf5_pass,PASS,2026-09-03,8 Pillars
-MU,p8_pfcf_5y,63.375491,2026-09-03,8 Pillars input (below 22.5)
+MU,p8_pfcf_5y,67.637749,2026-09-03,8 Pillars input (below 22.5)
 MU,p8_pfcf_5y_pass,FAIL,2026-09-03,8 Pillars
 MU,pillars_passed,5/8,2026-09-03,8 Pillars (computable)
-MU,eps_est_current_fy,175.08318,2027-08-31,Yahoo earningsTrend
-MU,eps_est_next_fy,204.98972,2027-08-31,Yahoo earningsTrend
-MU,eps_growth_current_fy,1.3184,2027-08-31,Yahoo earningsTrend
-MU,eps_growth_next_fy,0.1708,2027-08-31,Yahoo earningsTrend
-MU,revenue_est_current_fy,275314170530,2027-08-31,Yahoo earningsTrend
-MU,revenue_est_next_fy,316395708050,2027-08-31,Yahoo earningsTrend
-MU,revenue_growth_current_fy,1.0671,2027-08-31,Yahoo earningsTrend
-MU,revenue_growth_next_fy,0.1492,2027-08-31,Yahoo earningsTrend
-MU,analyst_target_mean,1529.6888,2027-08-31,Yahoo earningsTrend
+MU,eps_est_current_fy,174.83574,2027-08-31,Yahoo earningsTrend
+MU,eps_est_next_fy,203.99416,2027-08-31,Yahoo earningsTrend
+MU,eps_growth_current_fy,1.3151,2027-08-31,Yahoo earningsTrend
+MU,eps_growth_next_fy,0.1668,2027-08-31,Yahoo earningsTrend
+MU,revenue_est_current_fy,275037147280,2027-08-31,Yahoo earningsTrend
+MU,revenue_est_next_fy,315437303290,2027-08-31,Yahoo earningsTrend
+MU,revenue_growth_current_fy,1.065,2027-08-31,Yahoo earningsTrend
+MU,revenue_growth_next_fy,0.1469,2027-08-31,Yahoo earningsTrend
+MU,analyst_target_mean,1503.0222,2027-08-31,Yahoo earningsTrend
 MU,analyst_count,45,2027-08-31,Yahoo earningsTrend
 MU,next_earnings_date,2026-12-17,,Yahoo calendar
 MU,ex_dividend_date,2026-10-14,,Yahoo calendar
@@ -438,13 +438,13 @@ MU,holder_9_pct,0.0176,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 MU,holder_10_name,Primecap Management Company,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 MU,holder_10_pct,0.0165,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 MU,short_pct_float,0.0212,2026-11-13,Yahoo (FINRA)
-MU,px_hi52,1213.560059,2026-11-27,Yahoo daily closes
-MU,px_lo52,225.520004,2026-11-27,Yahoo daily closes
-MU,px_ath,1213.560059,2026-11-27,Yahoo daily closes
-MU,px_ma50,888.8642,2026-11-27,Yahoo daily closes
-MU,px_ma200,777.662251,2026-11-27,Yahoo daily closes
-MU,px_ret30,-0.342016,2026-11-27,Yahoo daily closes
-MU,px_cagr5,0.50633,2026-11-27,Yahoo daily closes
+MU,px_hi52,1213.560059,2026-11-30,Yahoo daily closes
+MU,px_lo52,225.520004,2026-11-30,Yahoo daily closes
+MU,px_ath,1213.560059,2026-11-30,Yahoo daily closes
+MU,px_ma50,882.357401,2026-11-30,Yahoo daily closes
+MU,px_ma200,779.044701,2026-11-30,Yahoo daily closes
+MU,px_ret30,-0.21959,2026-11-30,Yahoo daily closes
+MU,px_cagr5,0.516306,2026-11-30,Yahoo daily closes
 MU,g_cash_debt_score,5.0,2026-09-03,workbook Thresholds ladder (1-5)
 MU,g_cash_debt_grade,A,2026-09-03,A>=4.5 B>=3.75 C>=3 D>=2
 MU,g_revenue_margin_score,5.0,2026-09-03,workbook Thresholds ladder (1-5)
@@ -487,16 +487,16 @@ MU,vm_high_exit_pfcf,20,2026-09-03,Value Model suggestion
 MU,vm_high_share_change,-0.00465,2026-09-03,Value Model suggestion
 MU,vm_high_rev_y10,538819743703.46466,2026-09-03,Value Model suggestion
 MU,vm_high_fair_value,390.534956,2026-09-03,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
-MU,price_vs_mid_fv,1.686326,2026-11-27,price / mid fair value - 1
+MU,price_vs_mid_fv,1.866993,2026-11-30,price / mid fair value - 1
 MU,loss_maker_placeholder_margins,No,2026-09-03,Value Model
 MU,data_flags,,,desk_fetch
 NBIS,name,Nebius Group N.V.,,Yahoo / SEC
 NBIS,sector,Communication Services,,Yahoo
 NBIS,industry,Internet Content & Information,,Yahoo
 NBIS,currency,USD,,Yahoo
-NBIS,price_snapshot,89.46,2026-11-27,Yahoo Finance (delayed ~15 min)
-NBIS,shares_out,292902391.415158,,SEC cover / Yahoo
-NBIS,market_cap,26203047936.0,2026-11-27,price x shares
+NBIS,price_snapshot,95.33,2026-11-30,Yahoo Finance (delayed ~15 min)
+NBIS,shares_out,292902412.084339,,SEC cover / Yahoo
+NBIS,market_cap,27922386944.0,2026-11-30,price x shares
 NBIS,last_fiscal_year_end,2025-12-31,2025-12-31,SEC EDGAR companyfacts (XBRL)
 NBIS,years_of_history,4,2025-12-31,SEC EDGAR companyfacts (XBRL)
 NBIS,revenue_ttm,2189800000.0,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
@@ -529,8 +529,8 @@ NBIS,roic_5y_avg,-0.135357,2025-12-31,SEC EDGAR companyfacts (XBRL)
 NBIS,cash_and_st_investments,7425600000,2026-09-30,Yahoo latest quarter (cash incl. short-term investments; SEC balance sheet older)
 NBIS,total_debt,16096600064,2026-09-30,Yahoo latest quarter (cash incl. short-term investments; SEC balance sheet older)
 NBIS,net_cash,-8671000064,2026-09-30,Yahoo latest quarter (cash incl. short-term investments; SEC balance sheet older)
-NBIS,net_cash_per_share,-29.603719,2026-09-30,net cash / shares
-NBIS,enterprise_value,34874048000.0,2026-09-30,mcap + debt - cash
+NBIS,net_cash_per_share,-29.603717,2026-09-30,net cash / shares
+NBIS,enterprise_value,36593387008.0,2026-09-30,mcap + debt - cash
 NBIS,current_ratio,3.083781,2025-12-31,SEC EDGAR companyfacts (XBRL)
 NBIS,share_count_change_5y_total,,2025-12-31,SEC EDGAR companyfacts (XBRL)
 NBIS,share_count_change_per_yr_5y,-0.123659,2025-12-31,SEC EDGAR companyfacts (XBRL)
@@ -539,17 +539,17 @@ NBIS,dividends_paid_ttm,0,2026-09-30,Yahoo Finance trailing 12 months (newer tha
 NBIS,dividends_paid_5y,0,2025-12-31,SEC EDGAR companyfacts (XBRL)
 NBIS,buybacks_5y,10000000,2025-12-31,SEC EDGAR companyfacts (XBRL)
 NBIS,dividend_yield,0.0,2026-09-30,TTM dividends / mcap
-NBIS,pe_ttm,210.466248,2026-11-27,computed
-NBIS,pe_5y_avg_earnings,244.888298,2026-11-27,computed
-NBIS,pe_forward,,2026-11-27,computed
-NBIS,ps_ttm,11.965955,2026-11-27,computed
-NBIS,ev_sales,15.925677,2026-11-27,computed
-NBIS,pfcf_ttm,,2026-11-27,computed
-NBIS,pfcf_5y_avg,,2026-11-27,computed
+NBIS,pe_ttm,224.2762,2026-11-30,computed
+NBIS,pe_5y_avg_earnings,260.956887,2026-11-30,computed
+NBIS,pe_forward,,2026-11-30,computed
+NBIS,ps_ttm,12.751113,2026-11-30,computed
+NBIS,ev_sales,16.710835,2026-11-30,computed
+NBIS,pfcf_ttm,,2026-11-30,computed
+NBIS,pfcf_5y_avg,,2026-11-30,computed
 NBIS,piotroski_f,7,2025-12-31,"Piotroski 2000, 9/9 tests computable"
-NBIS,altman_z,2.565487,2025-12-31,Altman 1968 original weights
+NBIS,altman_z,2.697126,2025-12-31,Altman 1968 original weights
 NBIS,beneish_m,9.925454,2025-12-31,Beneish 1999 8-var; 0 index(es) missing set to 1.0
-NBIS,p1_pe_5y,244.888298,2025-12-31,8 Pillars input (below 22.5)
+NBIS,p1_pe_5y,260.956887,2025-12-31,8 Pillars input (below 22.5)
 NBIS,p1_pe_5y_pass,FAIL,2025-12-31,8 Pillars
 NBIS,p2_roic_5y,-0.135357,2025-12-31,8 Pillars input (above 0.09)
 NBIS,p2_roic_5y_pass,FAIL,2025-12-31,8 Pillars
@@ -601,13 +601,13 @@ NBIS,holder_9_pct,0.0205,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 NBIS,holder_10_name,State Street Corporation,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 NBIS,holder_10_pct,0.0201,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 NBIS,short_pct_float,0.2127,2026-11-13,Yahoo (FINRA)
-NBIS,px_hi52,286.690002,2026-11-27,Yahoo daily closes
-NBIS,px_lo52,73.870003,2026-11-27,Yahoo daily closes
-NBIS,px_ath,286.690002,2026-11-27,Yahoo daily closes
-NBIS,px_ma50,171.5526,2026-11-27,Yahoo daily closes
-NBIS,px_ma200,179.748375,2026-11-27,Yahoo daily closes
-NBIS,px_ret30,-0.509378,2026-11-27,Yahoo daily closes
-NBIS,px_cagr5,,2026-11-27,Yahoo daily closes
+NBIS,px_hi52,286.690002,2026-11-30,Yahoo daily closes
+NBIS,px_lo52,73.870003,2026-11-30,Yahoo daily closes
+NBIS,px_ath,286.690002,2026-11-30,Yahoo daily closes
+NBIS,px_ma50,168.988401,2026-11-30,Yahoo daily closes
+NBIS,px_ma200,179.776375,2026-11-30,Yahoo daily closes
+NBIS,px_ret30,-0.381536,2026-11-30,Yahoo daily closes
+NBIS,px_cagr5,,2026-11-30,Yahoo daily closes
 NBIS,g_cash_debt_score,5.0,2025-12-31,workbook Thresholds ladder (1-5)
 NBIS,g_cash_debt_grade,A,2025-12-31,A>=4.5 B>=3.75 C>=3 D>=2
 NBIS,g_revenue_margin_score,3.5,2025-12-31,workbook Thresholds ladder (1-5)
@@ -638,29 +638,29 @@ NBIS,vm_low_fcf_margin,0.08,2025-12-31,Value Model suggestion
 NBIS,vm_low_exit_pfcf,12.0,2025-12-31,Value Model suggestion
 NBIS,vm_low_share_change,0.06,2025-12-31,Value Model suggestion
 NBIS,vm_low_rev_y10,25000000000.000015,2025-12-31,Value Model suggestion
-NBIS,vm_low_fair_value,-11.141305,2025-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
+NBIS,vm_low_fair_value,-11.141304,2025-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
 NBIS,vm_mid_rev_growth,0.316382,2025-12-31,Value Model suggestion
 NBIS,vm_mid_fcf_margin,0.15,2025-12-31,Value Model suggestion
 NBIS,vm_mid_exit_pfcf,16.0,2025-12-31,Value Model suggestion
 NBIS,vm_mid_share_change,0.04,2025-12-31,Value Model suggestion
 NBIS,vm_mid_rev_y10,50000000000.00002,2025-12-31,Value Model suggestion
-NBIS,vm_mid_fair_value,82.078425,2025-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
+NBIS,vm_mid_fair_value,82.07842,2025-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
 NBIS,vm_high_rev_growth,0.396077,2025-12-31,Value Model suggestion
 NBIS,vm_high_fcf_margin,0.22,2025-12-31,Value Model suggestion
 NBIS,vm_high_exit_pfcf,20.0,2025-12-31,Value Model suggestion
 NBIS,vm_high_share_change,0.025,2025-12-31,Value Model suggestion
 NBIS,vm_high_rev_y10,90000000000.00008,2025-12-31,Value Model suggestion
-NBIS,vm_high_fair_value,396.575651,2025-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
-NBIS,price_vs_mid_fv,0.089933,2026-11-27,price / mid fair value - 1
+NBIS,vm_high_fair_value,396.575623,2025-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
+NBIS,price_vs_mid_fv,0.16145,2026-11-30,price / mid fair value - 1
 NBIS,loss_maker_placeholder_margins,No,2025-12-31,Value Model
 NBIS,data_flags,"Foreign private issuer (files 20-F): no quarterly XBRL, so TTM may equal the last fiscal year or come from Yahoo. | History break: revenue fell >80% in FY2022 (restructuring / divestiture). Years before that belong to the former business and are dropped. | Only 4 usable fiscal years: 5/10-year averages are thin or n/a. | TTM figures from Yahoo (as of 2026-09-30); SEC XBRL TTM was older (2025-12-31). | Share count taken from Yahoo market cap ÷ price (SEC cover count looked stale or partial). | Margin history capped at +/-100% for FCF,FCF_TTM,GrossProfit,NetIncome,OperatingIncome (tiny-revenue years made raw ratios absurd). | Value model uses manual overrides from overrides.csv: dil,fcfm,mult,rev0,rev10.",,desk_fetch
 AMD,name,"Advanced Micro Devices, Inc.",,Yahoo / SEC
 AMD,sector,Technology,,Yahoo
 AMD,industry,Semiconductors,,Yahoo
 AMD,currency,USD,,Yahoo
-AMD,price_snapshot,424.54,2026-11-27,Yahoo Finance (delayed ~15 min)
+AMD,price_snapshot,427.78,2026-11-30,Yahoo Finance (delayed ~15 min)
 AMD,shares_out,1640087251,,SEC cover / Yahoo
-AMD,market_cap,696282641539.54,2026-11-27,price x shares
+AMD,market_cap,701596524232.7799,2026-11-30,price x shares
 AMD,last_fiscal_year_end,2025-12-27,2025-12-27,SEC EDGAR companyfacts (XBRL)
 AMD,years_of_history,11,2025-12-27,SEC EDGAR companyfacts (XBRL)
 AMD,revenue_ttm,45436000000,2026-09-26,SEC 10-Q roll-forward (last FY + YTD - prior YTD)
@@ -694,7 +694,7 @@ AMD,cash_and_st_investments,15776000000,2026-09-26,SEC latest balance sheet
 AMD,total_debt,7079000000,2026-09-26,SEC latest balance sheet
 AMD,net_cash,8697000000,2026-09-26,SEC latest balance sheet
 AMD,net_cash_per_share,5.302767,2026-09-26,net cash / shares
-AMD,enterprise_value,687585641539.54,2026-09-26,mcap + debt - cash
+AMD,enterprise_value,692899524232.7799,2026-09-26,mcap + debt - cash
 AMD,current_ratio,2.850026,2025-12-27,SEC EDGAR companyfacts (XBRL)
 AMD,share_count_change_5y_total,0.355427,2025-12-27,SEC EDGAR companyfacts (XBRL)
 AMD,share_count_change_per_yr_5y,0.062711,2025-12-27,SEC EDGAR companyfacts (XBRL)
@@ -703,17 +703,17 @@ AMD,dividends_paid_ttm,0,2026-09-26,SEC 10-Q roll-forward (last FY + YTD - prior
 AMD,dividends_paid_5y,0,2025-12-27,SEC EDGAR companyfacts (XBRL)
 AMD,buybacks_5y,8627000000,2025-12-27,SEC EDGAR companyfacts (XBRL)
 AMD,dividend_yield,0.0,2026-09-26,TTM dividends / mcap
-AMD,pe_ttm,91.387668,2026-11-27,computed
-AMD,pe_5y_avg_earnings,307.762837,2026-11-27,computed
-AMD,pe_forward,25.272645,2026-11-27,computed
-AMD,ps_ttm,15.32447,2026-11-27,computed
-AMD,ev_sales,15.133058,2026-11-27,computed
-AMD,pfcf_ttm,98.679513,2026-11-27,computed
-AMD,pfcf_5y_avg,209.774235,2026-11-27,computed
+AMD,pe_ttm,92.085119,2026-11-30,computed
+AMD,pe_5y_avg_earnings,310.111618,2026-11-30,computed
+AMD,pe_forward,25.427165,2026-11-30,computed
+AMD,ps_ttm,15.441424,2026-11-30,computed
+AMD,ev_sales,15.250012,2026-11-30,computed
+AMD,pfcf_ttm,99.432614,2026-11-30,computed
+AMD,pfcf_5y_avg,211.375188,2026-11-30,computed
 AMD,piotroski_f,8,2025-12-27,"Piotroski 2000, 9/9 tests computable"
-AMD,altman_z,31.000637,2025-12-27,Altman 1968 original weights
+AMD,altman_z,31.229568,2025-12-27,Altman 1968 original weights
 AMD,beneish_m,-2.683712,2025-12-27,Beneish 1999 8-var; 0 index(es) missing set to 1.0
-AMD,p1_pe_5y,307.762837,2025-12-27,8 Pillars input (below 22.5)
+AMD,p1_pe_5y,310.111618,2025-12-27,8 Pillars input (below 22.5)
 AMD,p1_pe_5y_pass,FAIL,2025-12-27,8 Pillars
 AMD,p2_roic_5y,0.174793,2025-12-27,8 Pillars input (above 0.09)
 AMD,p2_roic_5y_pass,PASS,2025-12-27,8 Pillars
@@ -727,20 +727,20 @@ AMD,p6_rev_growth_5y,3.653897,2025-12-27,8 Pillars input (above 0.0)
 AMD,p6_rev_growth_5y_pass,PASS,2025-12-27,8 Pillars
 AMD,p7_ltliab_over_fcf5,1.347313,2025-12-27,8 Pillars input (below 5)
 AMD,p7_ltliab_over_fcf5_pass,PASS,2025-12-27,8 Pillars
-AMD,p8_pfcf_5y,209.774235,2025-12-27,8 Pillars input (below 22.5)
+AMD,p8_pfcf_5y,211.375188,2025-12-27,8 Pillars input (below 22.5)
 AMD,p8_pfcf_5y_pass,FAIL,2025-12-27,8 Pillars
 AMD,pillars_passed,5/8,2025-12-27,8 Pillars (computable)
 AMD,eps_est_current_fy,8.08682,2026-12-31,Yahoo earningsTrend
-AMD,eps_est_next_fy,17.60696,2026-12-31,Yahoo earningsTrend
+AMD,eps_est_next_fy,17.60615,2026-12-31,Yahoo earningsTrend
 AMD,eps_growth_current_fy,0.9393,2026-12-31,Yahoo earningsTrend
-AMD,eps_growth_next_fy,1.1772,2026-12-31,Yahoo earningsTrend
+AMD,eps_growth_next_fy,1.1771,2026-12-31,Yahoo earningsTrend
 AMD,revenue_est_current_fy,52234356790,2026-12-31,Yahoo earningsTrend
-AMD,revenue_est_next_fy,95771906830,2026-12-31,Yahoo earningsTrend
+AMD,revenue_est_next_fy,95766146830,2026-12-31,Yahoo earningsTrend
 AMD,revenue_growth_current_fy,0.508,2026-12-31,Yahoo earningsTrend
-AMD,revenue_growth_next_fy,0.8335,2026-12-31,Yahoo earningsTrend
-AMD,analyst_target_mean,649.8857,2026-12-31,Yahoo earningsTrend
+AMD,revenue_growth_next_fy,0.8334,2026-12-31,Yahoo earningsTrend
+AMD,analyst_target_mean,646.82446,2026-12-31,Yahoo earningsTrend
 AMD,analyst_count,49,2026-12-31,Yahoo earningsTrend
-AMD,next_earnings_date,2027-02-02,,Yahoo calendar
+AMD,next_earnings_date,2027-02-02,,Yahoo calendar (estimated)
 AMD,ex_dividend_date,1995-04-27,,Yahoo calendar
 AMD,institutional_pct,0.75333,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 AMD,insider_pct,0.00446,2026-09-30,Yahoo Finance (13F filings via Yahoo)
@@ -765,13 +765,13 @@ AMD,holder_9_pct,0.0221,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 AMD,holder_10_name,Morgan Stanley,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 AMD,holder_10_pct,0.0145,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 AMD,short_pct_float,0.0297,2026-11-13,Yahoo (FINRA)
-AMD,px_hi52,649.419983,2026-11-27,Yahoo daily closes
-AMD,px_lo52,190.949997,2026-11-27,Yahoo daily closes
-AMD,px_ath,649.419983,2026-11-27,Yahoo daily closes
-AMD,px_ma50,545.939598,2026-11-27,Yahoo daily closes
-AMD,px_ma200,434.01465,2026-11-27,Yahoo daily closes
-AMD,px_ret30,-0.26606,2026-11-27,Yahoo daily closes
-AMD,px_cagr5,0.223556,2026-11-27,Yahoo daily closes
+AMD,px_hi52,649.419983,2026-11-30,Yahoo daily closes
+AMD,px_lo52,190.949997,2026-11-30,Yahoo daily closes
+AMD,px_ath,649.419983,2026-11-30,Yahoo daily closes
+AMD,px_ma50,543.298798,2026-11-30,Yahoo daily closes
+AMD,px_ma200,435.12385,2026-11-30,Yahoo daily closes
+AMD,px_ret30,-0.152575,2026-11-30,Yahoo daily closes
+AMD,px_cagr5,0.214477,2026-11-30,Yahoo daily closes
 AMD,g_cash_debt_score,5.0,2025-12-27,workbook Thresholds ladder (1-5)
 AMD,g_cash_debt_grade,A,2025-12-27,A>=4.5 B>=3.75 C>=3 D>=2
 AMD,g_revenue_margin_score,4.0,2025-12-27,workbook Thresholds ladder (1-5)
@@ -814,16 +814,16 @@ AMD,vm_high_exit_pfcf,20,2025-12-27,Value Model suggestion
 AMD,vm_high_share_change,0.057711,2025-12-27,Value Model suggestion
 AMD,vm_high_rev_y10,183813961279.62445,2025-12-27,Value Model suggestion
 AMD,vm_high_fair_value,73.948932,2025-12-27,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
-AMD,price_vs_mid_fv,14.296148,2026-11-27,price / mid fair value - 1
+AMD,price_vs_mid_fv,14.412885,2026-11-30,price / mid fair value - 1
 AMD,loss_maker_placeholder_margins,No,2025-12-27,Value Model
 AMD,data_flags,,,desk_fetch
 AAPL,name,Apple Inc.,,Yahoo / SEC
 AAPL,sector,Technology,,Yahoo
 AAPL,industry,Consumer Electronics,,Yahoo
 AAPL,currency,USD,,Yahoo
-AAPL,price_snapshot,358.54,2026-11-27,Yahoo Finance (delayed ~15 min)
+AAPL,price_snapshot,354.0,2026-11-30,Yahoo Finance (delayed ~15 min)
 AAPL,shares_out,14532182000,,SEC cover / Yahoo
-AAPL,market_cap,5210368534280.0,2026-11-27,price x shares
+AAPL,market_cap,5144392428000.0,2026-11-30,price x shares
 AAPL,last_fiscal_year_end,2026-09-26,2026-09-26,SEC EDGAR companyfacts (XBRL)
 AAPL,years_of_history,11,2026-09-26,SEC EDGAR companyfacts (XBRL)
 AAPL,revenue_ttm,478834000000,2026-09-26,SEC 10-Q roll-forward (last FY + YTD - prior YTD)
@@ -857,7 +857,7 @@ AAPL,cash_and_st_investments,56722000000,2026-09-26,SEC latest balance sheet
 AAPL,total_debt,78114000000,2026-09-26,SEC latest balance sheet
 AAPL,net_cash,-21392000000,2026-09-26,SEC latest balance sheet
 AAPL,net_cash_per_share,-1.472043,2026-09-26,net cash / shares
-AAPL,enterprise_value,5231760534280.0,2026-09-26,mcap + debt - cash
+AAPL,enterprise_value,5165784428000.0,2026-09-26,mcap + debt - cash
 AAPL,current_ratio,1.0232,2026-09-26,SEC EDGAR companyfacts (XBRL)
 AAPL,share_count_change_5y_total,-0.127164,2026-09-26,SEC EDGAR companyfacts (XBRL)
 AAPL,share_count_change_per_yr_5y,-0.026835,2026-09-26,SEC EDGAR companyfacts (XBRL)
@@ -865,18 +865,18 @@ AAPL,net_acquisitions_5y,306000000,2026-09-26,SEC EDGAR companyfacts (XBRL)
 AAPL,dividends_paid_ttm,15721000000,2026-09-26,SEC 10-Q roll-forward (last FY + YTD - prior YTD)
 AAPL,dividends_paid_5y,76242000000,2026-09-26,SEC EDGAR companyfacts (XBRL)
 AAPL,buybacks_5y,439002000000,2026-09-26,SEC EDGAR companyfacts (XBRL)
-AAPL,dividend_yield,0.003017,2026-09-26,TTM dividends / mcap
-AAPL,pe_ttm,39.420227,2026-11-27,computed
-AAPL,pe_5y_avg_earnings,48.720623,2026-11-27,computed
-AAPL,pe_forward,37.251209,2026-11-27,computed
-AAPL,ps_ttm,10.881367,2026-11-27,computed
-AAPL,ev_sales,10.926042,2026-11-27,computed
-AAPL,pfcf_ttm,38.295764,2026-11-27,computed
-AAPL,pfcf_5y_avg,46.969285,2026-11-27,computed
+AAPL,dividend_yield,0.003056,2026-09-26,TTM dividends / mcap
+AAPL,pe_ttm,38.92107,2026-11-30,computed
+AAPL,pe_5y_avg_earnings,48.1037,2026-11-30,computed
+AAPL,pe_forward,36.767275,2026-11-30,computed
+AAPL,ps_ttm,10.743582,2026-11-30,computed
+AAPL,ev_sales,10.788257,2026-11-30,computed
+AAPL,pfcf_ttm,37.810846,2026-11-30,computed
+AAPL,pfcf_5y_avg,46.374538,2026-11-30,computed
 AAPL,piotroski_f,9,2026-09-26,"Piotroski 2000, 9/9 tests computable"
-AAPL,altman_z,13.221671,2026-09-26,Altman 1968 original weights
+AAPL,altman_z,13.086314,2026-09-26,Altman 1968 original weights
 AAPL,beneish_m,-2.529805,2026-09-26,Beneish 1999 8-var; 0 index(es) missing set to 1.0
-AAPL,p1_pe_5y,48.720623,2026-09-26,8 Pillars input (below 22.5)
+AAPL,p1_pe_5y,48.1037,2026-09-26,8 Pillars input (below 22.5)
 AAPL,p1_pe_5y_pass,FAIL,2026-09-26,8 Pillars
 AAPL,p2_roic_5y,0.975216,2026-09-26,8 Pillars input (above 0.09)
 AAPL,p2_roic_5y_pass,PASS,2026-09-26,8 Pillars
@@ -890,7 +890,7 @@ AAPL,p6_rev_growth_5y,0.308944,2026-09-26,8 Pillars input (above 0.0)
 AAPL,p6_rev_growth_5y_pass,PASS,2026-09-26,8 Pillars
 AAPL,p7_ltliab_over_fcf5,1.104647,2026-09-26,8 Pillars input (below 5)
 AAPL,p7_ltliab_over_fcf5_pass,PASS,2026-09-26,8 Pillars
-AAPL,p8_pfcf_5y,46.969285,2026-09-26,8 Pillars input (below 22.5)
+AAPL,p8_pfcf_5y,46.374538,2026-09-26,8 Pillars input (below 22.5)
 AAPL,p8_pfcf_5y_pass,FAIL,2026-09-26,8 Pillars
 AAPL,pillars_passed,6/8,2026-09-26,8 Pillars (computable)
 AAPL,eps_est_current_fy,9.42944,2027-09-30,Yahoo earningsTrend
@@ -901,8 +901,8 @@ AAPL,revenue_est_current_fy,528236958590,2027-09-30,Yahoo earningsTrend
 AAPL,revenue_est_next_fy,571120334580,2027-09-30,Yahoo earningsTrend
 AAPL,revenue_growth_current_fy,0.1032,2027-09-30,Yahoo earningsTrend
 AAPL,revenue_growth_next_fy,0.0812,2027-09-30,Yahoo earningsTrend
-AAPL,analyst_target_mean,345.6313,2027-09-30,Yahoo earningsTrend
-AAPL,analyst_count,39,2027-09-30,Yahoo earningsTrend
+AAPL,analyst_target_mean,347.35843,2027-09-30,Yahoo earningsTrend
+AAPL,analyst_count,38,2027-09-30,Yahoo earningsTrend
 AAPL,next_earnings_date,2027-01-28,,Yahoo calendar
 AAPL,ex_dividend_date,2026-11-12,,Yahoo calendar
 AAPL,institutional_pct,0.66498,2026-09-30,Yahoo Finance (13F filings via Yahoo)
@@ -928,13 +928,13 @@ AAPL,holder_9_pct,0.0155,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 AAPL,holder_10_name,Invesco Ltd.,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 AAPL,holder_10_pct,0.0132,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 AAPL,short_pct_float,0.0099,2026-11-13,Yahoo (FINRA)
-AAPL,px_hi52,358.540009,2026-11-27,Yahoo daily closes
-AAPL,px_lo52,246.630005,2026-11-27,Yahoo daily closes
-AAPL,px_ath,358.540009,2026-11-27,Yahoo daily closes
-AAPL,px_ma50,343.476002,2026-11-27,Yahoo daily closes
-AAPL,px_ma200,304.81735,2026-11-27,Yahoo daily closes
-AAPL,px_ret30,0.042783,2026-11-27,Yahoo daily closes
-AAPL,px_cagr5,0.179866,2026-11-27,Yahoo daily closes
+AAPL,px_hi52,358.540009,2026-11-30,Yahoo daily closes
+AAPL,px_lo52,246.630005,2026-11-30,Yahoo daily closes
+AAPL,px_ath,358.540009,2026-11-30,Yahoo daily closes
+AAPL,px_ma50,343.833401,2026-11-30,Yahoo daily closes
+AAPL,px_ma200,305.2787,2026-11-30,Yahoo daily closes
+AAPL,px_ret30,0.027189,2026-11-30,Yahoo daily closes
+AAPL,px_cagr5,0.171781,2026-11-30,Yahoo daily closes
 AAPL,g_cash_debt_score,3.0,2026-09-26,workbook Thresholds ladder (1-5)
 AAPL,g_cash_debt_grade,C,2026-09-26,A>=4.5 B>=3.75 C>=3 D>=2
 AAPL,g_revenue_margin_score,4.0,2026-09-26,workbook Thresholds ladder (1-5)
@@ -977,16 +977,16 @@ AAPL,vm_high_exit_pfcf,20,2026-09-26,Value Model suggestion
 AAPL,vm_high_share_change,-0.031835,2026-09-26,Value Model suggestion
 AAPL,vm_high_rev_y10,700143403881.8186,2026-09-26,Value Model suggestion
 AAPL,vm_high_fair_value,151.208453,2026-09-26,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
-AAPL,price_vs_mid_fv,2.428814,2026-11-27,price / mid fair value - 1
+AAPL,price_vs_mid_fv,2.385396,2026-11-30,price / mid fair value - 1
 AAPL,loss_maker_placeholder_margins,No,2026-09-26,Value Model
 AAPL,data_flags,,,desk_fetch
 PANW,name,"Palo Alto Networks, Inc.",,Yahoo / SEC
 PANW,sector,Technology,,Yahoo
 PANW,industry,Software - Infrastructure,,Yahoo
 PANW,currency,USD,,Yahoo
-PANW,price_snapshot,366.76,2026-11-27,Yahoo Finance (delayed ~15 min)
+PANW,price_snapshot,403.96,2026-11-30,Yahoo Finance (delayed ~15 min)
 PANW,shares_out,821000000,,SEC cover / Yahoo
-PANW,market_cap,301109960000.0,2026-11-27,price x shares
+PANW,market_cap,331651160000.0,2026-11-30,price x shares
 PANW,last_fiscal_year_end,2026-07-31,2026-07-31,SEC EDGAR companyfacts (XBRL)
 PANW,years_of_history,11,2026-07-31,SEC EDGAR companyfacts (XBRL)
 PANW,revenue_ttm,12451000000,2026-10-31,SEC 10-Q roll-forward (last FY + YTD - prior YTD)
@@ -1020,7 +1020,7 @@ PANW,cash_and_st_investments,3055000000,2026-10-31,SEC latest balance sheet
 PANW,total_debt,1991500000,2026-10-31,SEC latest balance sheet
 PANW,net_cash,1063500000,2026-10-31,SEC latest balance sheet
 PANW,net_cash_per_share,1.295371,2026-10-31,net cash / shares
-PANW,enterprise_value,300046460000.0,2026-10-31,mcap + debt - cash
+PANW,enterprise_value,330587660000.0,2026-10-31,mcap + debt - cash
 PANW,current_ratio,0.871007,2026-07-31,SEC EDGAR companyfacts (XBRL)
 PANW,share_count_change_5y_total,0.321342,2026-07-31,SEC EDGAR companyfacts (XBRL)
 PANW,share_count_change_per_yr_5y,0.057312,2026-07-31,SEC EDGAR companyfacts (XBRL)
@@ -1029,17 +1029,17 @@ PANW,dividends_paid_ttm,0,2026-10-31,SEC 10-Q roll-forward (last FY + YTD - prio
 PANW,dividends_paid_5y,0,2026-07-31,SEC EDGAR companyfacts (XBRL)
 PANW,buybacks_5y,2732000000,2026-07-31,SEC EDGAR companyfacts (XBRL)
 PANW,dividend_yield,0.0,2026-10-31,TTM dividends / mcap
-PANW,pe_ttm,662.362429,2026-11-27,computed
-PANW,pe_5y_avg_earnings,359.174034,2026-11-27,computed
-PANW,pe_forward,102.731394,2026-11-27,computed
-PANW,ps_ttm,24.183596,2026-11-27,computed
-PANW,ev_sales,24.098182,2026-11-27,computed
-PANW,pfcf_ttm,70.5506,2026-11-27,computed
-PANW,pfcf_5y_avg,99.665023,2026-11-27,computed
+PANW,pe_ttm,729.545007,2026-11-30,computed
+PANW,pe_5y_avg_earnings,395.6046,2026-11-30,computed
+PANW,pe_forward,113.336053,2026-11-30,computed
+PANW,ps_ttm,26.636508,2026-11-30,computed
+PANW,ev_sales,26.551093,2026-11-30,computed
+PANW,pfcf_ttm,77.706457,2026-11-30,computed
+PANW,pfcf_5y_avg,109.773919,2026-11-30,computed
 PANW,piotroski_f,4,2026-07-31,"Piotroski 2000, 9/9 tests computable"
-PANW,altman_z,8.949431,2026-07-31,Altman 1968 original weights
+PANW,altman_z,9.823368,2026-07-31,Altman 1968 original weights
 PANW,beneish_m,-2.596062,2026-07-31,Beneish 1999 8-var; 0 index(es) missing set to 1.0
-PANW,p1_pe_5y,359.174034,2026-07-31,8 Pillars input (below 22.5)
+PANW,p1_pe_5y,395.6046,2026-07-31,8 Pillars input (below 22.5)
 PANW,p1_pe_5y_pass,FAIL,2026-07-31,8 Pillars
 PANW,p2_roic_5y,0.018745,2026-07-31,8 Pillars input (above 0.09)
 PANW,p2_roic_5y_pass,FAIL,2026-07-31,8 Pillars
@@ -1053,7 +1053,7 @@ PANW,p6_rev_growth_5y,1.925448,2026-07-31,8 Pillars input (above 0.0)
 PANW,p6_rev_growth_5y_pass,PASS,2026-07-31,8 Pillars
 PANW,p7_ltliab_over_fcf5,3.655808,2026-07-31,8 Pillars input (below 5)
 PANW,p7_ltliab_over_fcf5_pass,PASS,2026-07-31,8 Pillars
-PANW,p8_pfcf_5y,99.665023,2026-07-31,8 Pillars input (below 22.5)
+PANW,p8_pfcf_5y,109.773919,2026-07-31,8 Pillars input (below 22.5)
 PANW,p8_pfcf_5y_pass,FAIL,2026-07-31,8 Pillars
 PANW,pillars_passed,3/7,2026-07-31,8 Pillars (computable)
 PANW,eps_est_current_fy,4.28006,2027-07-31,Yahoo earningsTrend
@@ -1066,7 +1066,7 @@ PANW,revenue_growth_current_fy,0.2687,2027-07-31,Yahoo earningsTrend
 PANW,revenue_growth_next_fy,0.1499,2027-07-31,Yahoo earningsTrend
 PANW,analyst_target_mean,412.11707,2027-07-31,Yahoo earningsTrend
 PANW,analyst_count,51,2027-07-31,Yahoo earningsTrend
-PANW,next_earnings_date,2027-02-16,,Yahoo calendar (estimated)
+PANW,next_earnings_date,2027-02-16,,Yahoo calendar
 PANW,ex_dividend_date,,,Yahoo calendar
 PANW,institutional_pct,0.84198,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 PANW,insider_pct,0.00656,2026-09-30,Yahoo Finance (13F filings via Yahoo)
@@ -1091,13 +1091,13 @@ PANW,holder_9_pct,0.1995,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 PANW,holder_10_name,Bank of America Corporation,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 PANW,holder_10_pct,0.1725,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 PANW,short_pct_float,0.0246,2026-11-13,Yahoo (FINRA)
-PANW,px_hi52,419.910004,2026-11-27,Yahoo daily closes
-PANW,px_lo52,141.669998,2026-11-27,Yahoo daily closes
-PANW,px_ath,419.910004,2026-11-27,Yahoo daily closes
-PANW,px_ma50,366.013201,2026-11-27,Yahoo daily closes
-PANW,px_ma200,285.25015,2026-11-27,Yahoo daily closes
-PANW,px_ret30,-0.070293,2026-11-27,Yahoo daily closes
-PANW,px_cagr5,0.327768,2026-11-27,Yahoo daily closes
+PANW,px_hi52,419.910004,2026-11-30,Yahoo daily closes
+PANW,px_lo52,141.669998,2026-11-30,Yahoo daily closes
+PANW,px_ath,419.910004,2026-11-30,Yahoo daily closes
+PANW,px_ma50,366.820801,2026-11-30,Yahoo daily closes
+PANW,px_ma200,286.4559,2026-11-30,Yahoo daily closes
+PANW,px_ret30,0.104108,2026-11-30,Yahoo daily closes
+PANW,px_cagr5,0.344743,2026-11-30,Yahoo daily closes
 PANW,g_cash_debt_score,3.0,2026-07-31,workbook Thresholds ladder (1-5)
 PANW,g_cash_debt_grade,C,2026-07-31,A>=4.5 B>=3.75 C>=3 D>=2
 PANW,g_revenue_margin_score,2.5,2026-07-31,workbook Thresholds ladder (1-5)
@@ -1140,24 +1140,24 @@ PANW,vm_high_exit_pfcf,17,2026-07-31,Value Model suggestion
 PANW,vm_high_share_change,0.052312,2026-07-31,Value Model suggestion
 PANW,vm_high_rev_y10,50371239367.29915,2026-07-31,Value Model suggestion
 PANW,vm_high_fair_value,93.716004,2026-07-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
-PANW,price_vs_mid_fv,4.680361,2026-11-27,price / mid fair value - 1
+PANW,price_vs_mid_fv,5.256513,2026-11-30,price / mid fair value - 1
 PANW,loss_maker_placeholder_margins,No,2026-07-31,Value Model
 PANW,data_flags,,,desk_fetch
 TSM,name,Taiwan Semiconductor Manufacturing Company Limited,,Yahoo / SEC
 TSM,sector,Technology,,Yahoo
 TSM,industry,Semiconductors,,Yahoo
 TSM,currency,USD,,Yahoo
-TSM,price_snapshot,353.34,2026-11-27,Yahoo Finance (delayed ~15 min)
+TSM,price_snapshot,365.37,2026-11-30,Yahoo Finance (delayed ~15 min)
 TSM,shares_out,5186472994,,SEC cover / Yahoo
-TSM,market_cap,1832588367699.96,2026-11-27,price x shares
+TSM,market_cap,1894981637817.78,2026-11-30,price x shares
 TSM,last_fiscal_year_end,2024-12-31,2024-12-31,SEC EDGAR companyfacts (XBRL)
 TSM,years_of_history,8,2024-12-31,SEC EDGAR companyfacts (XBRL)
-TSM,revenue_ttm,150143244659.19888,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
-TSM,net_income_ttm,76746571187.71788,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
-TSM,fcf_ttm,44257737928.99694,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
-TSM,cfo_ttm,94966466610.62921,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
-TSM,capex_ttm,50708728681.63227,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
-TSM,sbc_ttm,1150786.467083,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
+TSM,revenue_ttm,150394394942.2121,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
+TSM,net_income_ttm,76874948079.51772,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
+TSM,fcf_ttm,44331769520.8386,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
+TSM,cfo_ttm,95125320610.48889,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
+TSM,capex_ttm,50793551089.6503,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
+TSM,sbc_ttm,1152711.431123,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
 TSM,fcf_5y_avg,14866320000.0,2024-12-31,SEC EDGAR companyfacts (XBRL)
 TSM,fcf_10y_avg,12067425000.0,2024-12-31,SEC EDGAR companyfacts (XBRL)
 TSM,net_income_5y_avg,26999560000.0,2024-12-31,SEC EDGAR companyfacts (XBRL)
@@ -1179,57 +1179,57 @@ TSM,revenue_cagr_10y,,2024-12-31,SEC EDGAR companyfacts (XBRL)
 TSM,roic_ttm,,2026-09-30,TTM op. income x (1-21%) / latest invested capital
 TSM,roic_last_fy,0.492972,2024-12-31,SEC EDGAR companyfacts (XBRL)
 TSM,roic_5y_avg,0.481149,2024-12-31,SEC EDGAR companyfacts (XBRL)
-TSM,cash_and_st_investments,121970257554.70801,2026-09-30,Yahoo latest quarter (cash incl. short-term investments; SEC balance sheet older)
-TSM,total_debt,32481383274.821167,2026-09-30,Yahoo latest quarter (cash incl. short-term investments; SEC balance sheet older)
-TSM,net_cash,89488874279.88684,2026-09-30,Yahoo latest quarter (cash incl. short-term investments; SEC balance sheet older)
-TSM,net_cash_per_share,17.254283,2026-09-30,net cash / shares
-TSM,enterprise_value,1743099493420.0732,2026-09-30,mcap + debt - cash
+TSM,cash_and_st_investments,122174281816.8291,2026-09-30,Yahoo latest quarter (cash incl. short-term investments; SEC balance sheet older)
+TSM,total_debt,32535716112.909546,2026-09-30,Yahoo latest quarter (cash incl. short-term investments; SEC balance sheet older)
+TSM,net_cash,89638565703.91956,2026-09-30,Yahoo latest quarter (cash incl. short-term investments; SEC balance sheet older)
+TSM,net_cash_per_share,17.283145,2026-09-30,net cash / shares
+TSM,enterprise_value,1805343072113.8604,2026-09-30,mcap + debt - cash
 TSM,current_ratio,2.359943,2024-12-31,SEC EDGAR companyfacts (XBRL)
 TSM,share_count_change_5y_total,-0.000104,2024-12-31,SEC EDGAR companyfacts (XBRL)
 TSM,share_count_change_per_yr_5y,-2.1e-05,2024-12-31,SEC EDGAR companyfacts (XBRL)
 TSM,net_acquisitions_5y,0,2024-12-31,SEC EDGAR companyfacts (XBRL)
-TSM,dividends_paid_ttm,336190576.311015,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
+TSM,dividends_paid_ttm,336752935.001068,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
 TSM,dividends_paid_5y,48697100000,2024-12-31,SEC EDGAR companyfacts (XBRL)
 TSM,buybacks_5y,0,2024-12-31,SEC EDGAR companyfacts (XBRL)
-TSM,dividend_yield,0.000183,2026-09-30,TTM dividends / mcap
-TSM,pe_ttm,23.87844,2026-11-27,computed
-TSM,pe_5y_avg_earnings,67.874749,2026-11-27,computed
-TSM,pe_forward,15.420767,2026-11-27,computed
-TSM,ps_ttm,12.2056,2026-11-27,computed
-TSM,ev_sales,11.609577,2026-11-27,computed
-TSM,pfcf_ttm,41.407186,2026-11-27,computed
-TSM,pfcf_5y_avg,123.27115,2026-11-27,computed
+TSM,dividend_yield,0.000178,2026-09-30,TTM dividends / mcap
+TSM,pe_ttm,24.650184,2026-11-30,computed
+TSM,pe_5y_avg_earnings,70.185649,2026-11-30,computed
+TSM,pe_forward,15.934528,2026-11-30,computed
+TSM,ps_ttm,12.600082,2026-11-30,computed
+TSM,ev_sales,12.004058,2026-11-30,computed
+TSM,pfcf_ttm,42.745455,2026-11-30,computed
+TSM,pfcf_5y_avg,127.468105,2026-11-30,computed
 TSM,piotroski_f,8,2024-12-31,"Piotroski 2000, 9/9 tests computable"
-TSM,altman_z,17.158757,2024-12-31,Altman 1968 original weights
+TSM,altman_z,17.667577,2024-12-31,Altman 1968 original weights
 TSM,beneish_m,-2.686199,2024-12-31,Beneish 1999 8-var; 2 index(es) missing set to 1.0
-TSM,p1_pe_5y,67.874749,2024-12-31,8 Pillars input (below 22.5)
+TSM,p1_pe_5y,70.185649,2024-12-31,8 Pillars input (below 22.5)
 TSM,p1_pe_5y_pass,FAIL,2024-12-31,8 Pillars
 TSM,p2_roic_5y,0.481149,2024-12-31,8 Pillars input (above 0.09)
 TSM,p2_roic_5y_pass,PASS,2024-12-31,8 Pillars
 TSM,p3_shares_trend,-2.1e-05,2024-12-31,8 Pillars input (below 0.0)
 TSM,p3_shares_trend_pass,PASS,2024-12-31,8 Pillars
-TSM,p4_fcf_growth_5y,7.555857,2024-12-31,8 Pillars input (above 0.0)
+TSM,p4_fcf_growth_5y,7.570169,2024-12-31,8 Pillars input (above 0.0)
 TSM,p4_fcf_growth_5y_pass,PASS,2024-12-31,8 Pillars
-TSM,p5_ni_growth_5y,5.48537,2024-12-31,8 Pillars input (above 0.0)
+TSM,p5_ni_growth_5y,5.496218,2024-12-31,8 Pillars input (above 0.0)
 TSM,p5_ni_growth_5y_pass,PASS,2024-12-31,8 Pillars
-TSM,p6_rev_growth_5y,3.197052,2024-12-31,8 Pillars input (above 0.0)
+TSM,p6_rev_growth_5y,3.204073,2024-12-31,8 Pillars input (above 0.0)
 TSM,p6_rev_growth_5y_pass,PASS,2024-12-31,8 Pillars
 TSM,p7_ltliab_over_fcf5,2.264434,2024-12-31,8 Pillars input (below 5)
 TSM,p7_ltliab_over_fcf5_pass,PASS,2024-12-31,8 Pillars
-TSM,p8_pfcf_5y,123.27115,2024-12-31,8 Pillars input (below 22.5)
+TSM,p8_pfcf_5y,127.468105,2024-12-31,8 Pillars input (below 22.5)
 TSM,p8_pfcf_5y_pass,FAIL,2024-12-31,8 Pillars
 TSM,pillars_passed,6/8,2024-12-31,8 Pillars (computable)
 TSM,eps_est_current_fy,17.50426,2026-12-31,Yahoo earningsTrend
 TSM,eps_est_next_fy,23.41529,2026-12-31,Yahoo earningsTrend
 TSM,eps_growth_current_fy,0.6436,2026-12-31,Yahoo earningsTrend
 TSM,eps_growth_next_fy,0.3377,2026-12-31,Yahoo earningsTrend
-TSM,revenue_est_current_fy,169633514568.4617,2026-12-31,Yahoo earningsTrend
-TSM,revenue_est_next_fy,234245536759.1047,2026-12-31,Yahoo earningsTrend
+TSM,revenue_est_current_fy,169917266962.97736,2026-12-31,Yahoo earningsTrend
+TSM,revenue_est_next_fy,234637368126.4444,2026-12-31,Yahoo earningsTrend
 TSM,revenue_growth_current_fy,0.4667,2026-12-31,Yahoo earningsTrend
 TSM,revenue_growth_next_fy,0.3809,2026-12-31,Yahoo earningsTrend
 TSM,analyst_target_mean,586.693,2026-12-31,Yahoo earningsTrend
 TSM,analyst_count,20,2026-12-31,Yahoo earningsTrend
-TSM,next_earnings_date,2027-01-14,,Yahoo calendar (estimated)
+TSM,next_earnings_date,2027-01-14,,Yahoo calendar
 TSM,ex_dividend_date,2026-12-10,,Yahoo calendar
 TSM,institutional_pct,0.15421,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 TSM,insider_pct,0.00022,2026-09-30,Yahoo Finance (13F filings via Yahoo)
@@ -1254,13 +1254,13 @@ TSM,holder_9_pct,0.0031,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 TSM,holder_10_name,Price (T.Rowe) Associates Inc,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 TSM,holder_10_pct,0.0024,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 TSM,short_pct_float,0.0069,2026-11-13,Yahoo (FINRA)
-TSM,px_hi52,485.799988,2026-11-27,Yahoo daily closes
-TSM,px_lo52,276.959991,2026-11-27,Yahoo daily closes
-TSM,px_ath,485.799988,2026-11-27,Yahoo daily closes
-TSM,px_ma50,416.724601,2026-11-27,Yahoo daily closes
-TSM,px_ma200,403.405251,2026-11-27,Yahoo daily closes
-TSM,px_ret30,-0.196059,2026-11-27,Yahoo daily closes
-TSM,px_cagr5,0.247196,2026-11-27,Yahoo daily closes
+TSM,px_hi52,485.799988,2026-11-30,Yahoo daily closes
+TSM,px_lo52,276.959991,2026-11-30,Yahoo daily closes
+TSM,px_ath,485.799988,2026-11-30,Yahoo daily closes
+TSM,px_ma50,415.3386,2026-11-30,Yahoo daily closes
+TSM,px_ma200,403.3916,2026-11-30,Yahoo daily closes
+TSM,px_ret30,-0.100362,2026-11-30,Yahoo daily closes
+TSM,px_cagr5,0.25093,2026-11-30,Yahoo daily closes
 TSM,g_cash_debt_score,5.0,2024-12-31,workbook Thresholds ladder (1-5)
 TSM,g_cash_debt_grade,A,2024-12-31,A>=4.5 B>=3.75 C>=3 D>=2
 TSM,g_revenue_margin_score,4.5,2024-12-31,workbook Thresholds ladder (1-5)
@@ -1289,41 +1289,41 @@ TSM,vm_low_rev_growth,0.069292,2024-12-31,Value Model suggestion
 TSM,vm_low_fcf_margin,0.215294,2024-12-31,Value Model suggestion
 TSM,vm_low_exit_pfcf,14,2024-12-31,Value Model suggestion
 TSM,vm_low_share_change,0.009979,2024-12-31,Value Model suggestion
-TSM,vm_low_rev_y10,293405561251.41943,2024-12-31,Value Model suggestion
-TSM,vm_low_fair_value,79.554567,2024-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
+TSM,vm_low_rev_y10,293896351828.8657,2024-12-31,Value Model suggestion
+TSM,vm_low_fair_value,79.687641,2024-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
 TSM,vm_mid_rev_growth,0.103938,2024-12-31,Value Model suggestion
 TSM,vm_mid_fcf_margin,0.215294,2024-12-31,Value Model suggestion
 TSM,vm_mid_exit_pfcf,17,2024-12-31,Value Model suggestion
 TSM,vm_mid_share_change,-2.1e-05,2024-12-31,Value Model suggestion
-TSM,vm_mid_rev_y10,403600512129.41113,2024-12-31,Value Model suggestion
-TSM,vm_mid_fair_value,132.204266,2024-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
+TSM,vm_mid_rev_y10,404275629968.21674,2024-12-31,Value Model suggestion
+TSM,vm_mid_fair_value,132.425409,2024-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
 TSM,vm_high_rev_growth,0.138584,2024-12-31,Value Model suggestion
 TSM,vm_high_fcf_margin,0.269117,2024-12-31,Value Model suggestion
 TSM,vm_high_exit_pfcf,20,2024-12-31,Value Model suggestion
 TSM,vm_high_share_change,-0.005021,2024-12-31,Value Model suggestion
-TSM,vm_high_rev_y10,549737516081.0872,2024-12-31,Value Model suggestion
-TSM,vm_high_fair_value,259.342311,2024-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
-TSM,price_vs_mid_fv,1.672682,2026-11-27,price / mid fair value - 1
+TSM,vm_high_rev_y10,550657082812.5785,2024-12-31,Value Model suggestion
+TSM,vm_high_fair_value,259.776123,2024-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
+TSM,price_vs_mid_fv,1.759063,2026-11-30,price / mid fair value - 1
 TSM,loss_maker_placeholder_margins,No,2024-12-31,Value Model
-TSM,data_flags,"Foreign private issuer (files 20-F): no quarterly XBRL, so TTM may equal the last fiscal year or come from Yahoo. | Reports under IFRS: some US-GAAP line items are missing or mapped approximately. | TTM figures from Yahoo (as of 2026-09-30); SEC XBRL TTM was older (2024-12-31). | Converted to USD at today's rate: statements TWD->USD x0.0303638 (history at today's rate, so growth is in local currency). Annual history from SEC XBRL (USD as filed); TTM and balance sheet from Yahoo, converted. | Value model uses manual overrides from overrides.csv: late.",,desk_fetch
+TSM,data_flags,"Foreign private issuer (files 20-F): no quarterly XBRL, so TTM may equal the last fiscal year or come from Yahoo. | Reports under IFRS: some US-GAAP line items are missing or mapped approximately. | TTM figures from Yahoo (as of 2026-09-30); SEC XBRL TTM was older (2024-12-31). | Converted to USD at today's rate: statements TWD->USD x0.0304145 (history at today's rate, so growth is in local currency). Annual history from SEC XBRL (USD as filed); TTM and balance sheet from Yahoo, converted. | Value model uses manual overrides from overrides.csv: late.",,desk_fetch
 ASML,name,ASML Holding N.V.,,Yahoo / SEC
 ASML,sector,Technology,,Yahoo
 ASML,industry,Semiconductor Equipment & Materials,,Yahoo
 ASML,currency,USD,,Yahoo
-ASML,price_snapshot,1325.82,2026-11-27,Yahoo Finance (delayed ~15 min)
+ASML,price_snapshot,1316.13,2026-11-30,Yahoo Finance (delayed ~15 min)
 ASML,shares_out,385417742,,SEC cover / Yahoo
-ASML,market_cap,510994550698.44,2026-11-27,price x shares
+ASML,market_cap,507259852778.46,2026-11-30,price x shares
 ASML,last_fiscal_year_end,2025-12-31,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
 ASML,years_of_history,4,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
-ASML,revenue_ttm,43107457455.57547,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
-ASML,net_income_ttm,14714753290.02142,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
-ASML,fcf_ttm,22932619151.9022,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
-ASML,cfo_ttm,24817406688.416004,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
-ASML,capex_ttm,1884787536.513805,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
+ASML,revenue_ttm,43004136423.11096,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
+ASML,net_income_ttm,14679484601.211548,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
+ASML,fcf_ttm,22877653676.605225,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
+ASML,cfo_ttm,24757923707.199097,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
+ASML,capex_ttm,1880270030.593872,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
 ASML,sbc_ttm,,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
-ASML,fcf_5y_avg,8333815405.127406,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
-ASML,fcf_10y_avg,8333815405.127406,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
-ASML,net_income_5y_avg,8366331512.027979,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
+ASML,fcf_5y_avg,8313840707.874298,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
+ASML,fcf_10y_avg,8313840707.874298,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
+ASML,net_income_5y_avg,8346278879.356384,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
 ASML,gross_margin_ttm,0.543372,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
 ASML,gross_margin_5y,0.514839,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
 ASML,gross_margin_10y,0.514839,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
@@ -1342,11 +1342,11 @@ ASML,revenue_cagr_10y,,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC X
 ASML,roic_ttm,1.359937,2026-09-30,TTM op. income x (1-21%) / latest invested capital
 ASML,roic_last_fy,0.80527,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
 ASML,roic_5y_avg,0.75463,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
-ASML,cash_and_st_investments,13907501926.714966,2026-09-30,Yahoo latest quarter (cash incl. short-term investments; SEC balance sheet older)
-ASML,total_debt,2143715194.856598,2026-09-30,Yahoo latest quarter (cash incl. short-term investments; SEC balance sheet older)
-ASML,net_cash,11763786731.858368,2026-09-30,Yahoo latest quarter (cash incl. short-term investments; SEC balance sheet older)
-ASML,net_cash_per_share,30.522172,2026-09-30,net cash / shares
-ASML,enterprise_value,499230763966.58167,2026-09-30,mcap + debt - cash
+ASML,cash_and_st_investments,13874168078.167969,2026-09-30,Yahoo latest quarter (cash incl. short-term investments; SEC balance sheet older)
+ASML,total_debt,2138577084.647461,2026-09-30,Yahoo latest quarter (cash incl. short-term investments; SEC balance sheet older)
+ASML,net_cash,11735590993.520508,2026-09-30,Yahoo latest quarter (cash incl. short-term investments; SEC balance sheet older)
+ASML,net_cash_per_share,30.449016,2026-09-30,net cash / shares
+ASML,enterprise_value,495524261784.9395,2026-09-30,mcap + debt - cash
 ASML,current_ratio,,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
 ASML,share_count_change_5y_total,,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
 ASML,share_count_change_per_yr_5y,-0.00768,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
@@ -1355,17 +1355,17 @@ ASML,dividends_paid_ttm,0,2026-09-30,Yahoo Finance trailing 12 months (newer tha
 ASML,dividends_paid_5y,0,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
 ASML,buybacks_5y,0,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
 ASML,dividend_yield,0.0,2026-09-30,TTM dividends / mcap
-ASML,pe_ttm,34.726681,2026-11-27,computed
-ASML,pe_5y_avg_earnings,61.077493,2026-11-27,computed
-ASML,pe_forward,23.835813,2026-11-27,computed
-ASML,ps_ttm,11.853971,2026-11-27,computed
-ASML,ev_sales,11.581077,2026-11-27,computed
-ASML,pfcf_ttm,22.282433,2026-11-27,computed
-ASML,pfcf_5y_avg,61.315799,2026-11-27,computed
+ASML,pe_ttm,34.555699,2026-11-30,computed
+ASML,pe_5y_avg_earnings,60.776768,2026-11-30,computed
+ASML,pe_forward,23.629517,2026-11-30,computed
+ASML,ps_ttm,11.795606,2026-11-30,computed
+ASML,ev_sales,11.522712,2026-11-30,computed
+ASML,pfcf_ttm,22.172722,2026-11-30,computed
+ASML,pfcf_5y_avg,61.013901,2026-11-30,computed
 ASML,piotroski_f,,2025-12-31,"Piotroski 2000, 0/9 tests computable"
 ASML,altman_z,,2025-12-31,Altman 1968 original weights
 ASML,beneish_m,,2025-12-31,Beneish 1999 8-var; 0 index(es) missing set to 1.0
-ASML,p1_pe_5y,61.077493,2025-12-31,8 Pillars input (below 22.5)
+ASML,p1_pe_5y,60.776768,2025-12-31,8 Pillars input (below 22.5)
 ASML,p1_pe_5y_pass,FAIL,2025-12-31,8 Pillars
 ASML,p2_roic_5y,0.75463,2025-12-31,8 Pillars input (above 0.09)
 ASML,p2_roic_5y_pass,PASS,2025-12-31,8 Pillars
@@ -1379,18 +1379,18 @@ ASML,p6_rev_growth_5y,,2025-12-31,8 Pillars input (above 0.0)
 ASML,p6_rev_growth_5y_pass,n/a,2025-12-31,8 Pillars
 ASML,p7_ltliab_over_fcf5,,2025-12-31,8 Pillars input (below 5)
 ASML,p7_ltliab_over_fcf5_pass,n/a,2025-12-31,8 Pillars
-ASML,p8_pfcf_5y,61.315799,2025-12-31,8 Pillars input (below 22.5)
+ASML,p8_pfcf_5y,61.013901,2025-12-31,8 Pillars input (below 22.5)
 ASML,p8_pfcf_5y_pass,FAIL,2025-12-31,8 Pillars
 ASML,pillars_passed,1/3,2025-12-31,8 Pillars (computable)
-ASML,eps_est_current_fy,41.38044,2026-12-31,Yahoo earningsTrend
-ASML,eps_est_next_fy,56.94494,2026-12-31,Yahoo earningsTrend
-ASML,eps_growth_current_fy,0.6746,2026-12-31,Yahoo earningsTrend
-ASML,eps_growth_next_fy,0.3761,2026-12-31,Yahoo earningsTrend
-ASML,revenue_est_current_fy,48589673635.96298,2026-12-31,Yahoo earningsTrend
-ASML,revenue_est_next_fy,62938298762.02177,2026-12-31,Yahoo earningsTrend
-ASML,revenue_growth_current_fy,0.362,2026-12-31,Yahoo earningsTrend
-ASML,revenue_growth_next_fy,0.2953,2026-12-31,Yahoo earningsTrend
-ASML,analyst_target_mean,2125.4436,2026-12-31,Yahoo earningsTrend
+ASML,eps_est_current_fy,41.37124,2026-12-31,Yahoo earningsTrend
+ASML,eps_est_next_fy,56.9816,2026-12-31,Yahoo earningsTrend
+ASML,eps_growth_current_fy,0.6743,2026-12-31,Yahoo earningsTrend
+ASML,eps_growth_next_fy,0.3773,2026-12-31,Yahoo earningsTrend
+ASML,revenue_est_current_fy,48467298571.89766,2026-12-31,Yahoo earningsTrend
+ASML,revenue_est_next_fy,62810295543.58566,2026-12-31,Yahoo earningsTrend
+ASML,revenue_growth_current_fy,0.3619,2026-12-31,Yahoo earningsTrend
+ASML,revenue_growth_next_fy,0.2959,2026-12-31,Yahoo earningsTrend
+ASML,analyst_target_mean,2077.5808,2026-12-31,Yahoo earningsTrend
 ASML,analyst_count,16,2026-12-31,Yahoo earningsTrend
 ASML,next_earnings_date,2027-01-27,,Yahoo calendar
 ASML,ex_dividend_date,2026-10-27,,Yahoo calendar
@@ -1417,13 +1417,13 @@ ASML,holder_9_pct,0.0052,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 ASML,holder_10_name,Morgan Stanley,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 ASML,holder_10_pct,0.0046,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 ASML,short_pct_float,0.004,2026-11-13,Yahoo (FINRA)
-ASML,px_hi52,1989.439941,2026-11-27,Yahoo daily closes
-ASML,px_lo52,1015.429993,2026-11-27,Yahoo daily closes
-ASML,px_ath,1989.439941,2026-11-27,Yahoo daily closes
-ASML,px_ma50,1603.7498,2026-11-27,Yahoo daily closes
-ASML,px_ma200,1599.788701,2026-11-27,Yahoo daily closes
-ASML,px_ret30,-0.202682,2026-11-27,Yahoo daily closes
-ASML,px_cagr5,0.111356,2026-11-27,Yahoo daily closes
+ASML,px_hi52,1989.439941,2026-11-30,Yahoo daily closes
+ASML,px_lo52,1015.429993,2026-11-30,Yahoo daily closes
+ASML,px_ath,1989.439941,2026-11-30,Yahoo daily closes
+ASML,px_ma50,1596.473999,2026-11-30,Yahoo daily closes
+ASML,px_ma200,1599.335001,2026-11-30,Yahoo daily closes
+ASML,px_ret30,-0.159506,2026-11-30,Yahoo daily closes
+ASML,px_cagr5,0.100594,2026-11-30,Yahoo daily closes
 ASML,g_cash_debt_score,5.0,2025-12-31,workbook Thresholds ladder (1-5)
 ASML,g_cash_debt_grade,A,2025-12-31,A>=4.5 B>=3.75 C>=3 D>=2
 ASML,g_revenue_margin_score,4.5,2025-12-31,workbook Thresholds ladder (1-5)
@@ -1453,40 +1453,40 @@ ASML,vm_low_fcf_margin,0.24,2025-12-31,Value Model suggestion
 ASML,vm_low_exit_pfcf,14,2025-12-31,Value Model suggestion
 ASML,vm_low_share_change,0.01,2025-12-31,Value Model suggestion
 ASML,vm_low_rev_y10,89363300057.48845,2025-12-31,Value Model suggestion
-ASML,vm_low_fair_value,315.107066,2025-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
+ASML,vm_low_fair_value,315.03391,2025-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
 ASML,vm_mid_rev_growth,0.09,2025-12-31,Value Model suggestion
 ASML,vm_mid_fcf_margin,0.28,2025-12-31,Value Model suggestion
 ASML,vm_mid_exit_pfcf,17,2025-12-31,Value Model suggestion
 ASML,vm_mid_share_change,0,2025-12-31,Value Model suggestion
 ASML,vm_mid_rev_y10,118131447362.14674,2025-12-31,Value Model suggestion
-ASML,vm_mid_fair_value,619.229692,2025-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
+ASML,vm_mid_fair_value,619.156536,2025-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
 ASML,vm_high_rev_growth,0.12,2025-12-31,Value Model suggestion
 ASML,vm_high_fcf_margin,0.3,2025-12-31,Value Model suggestion
 ASML,vm_high_exit_pfcf,20,2025-12-31,Value Model suggestion
 ASML,vm_high_share_change,-0.005,2025-12-31,Value Model suggestion
 ASML,vm_high_rev_y10,154981825596.3762,2025-12-31,Value Model suggestion
-ASML,vm_high_fair_value,1054.117561,2025-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
-ASML,price_vs_mid_fv,1.14108,2026-11-27,price / mid fair value - 1
+ASML,vm_high_fair_value,1054.044405,2025-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
+ASML,price_vs_mid_fv,1.125682,2026-11-30,price / mid fair value - 1
 ASML,loss_maker_placeholder_margins,No,2025-12-31,Value Model
-ASML,data_flags,"No SEC XBRL annual data: using Yahoo fallbacks (4-5 years at most). | Only 4 usable fiscal years: 5/10-year averages are thin or n/a. | TTM figures from Yahoo (as of 2026-09-30); SEC XBRL TTM was older (none). | Converted to USD at today's rate: statements EUR->USD x1.09206 (history at today's rate, so growth is in local currency). | Value model uses manual overrides from overrides.csv: fcfm,g,late,rev0.",,desk_fetch
+ASML,data_flags,"No SEC XBRL annual data: using Yahoo fallbacks (4-5 years at most). | Only 4 usable fiscal years: 5/10-year averages are thin or n/a. | TTM figures from Yahoo (as of 2026-09-30); SEC XBRL TTM was older (none). | Converted to USD at today's rate: statements EUR->USD x1.08944 (history at today's rate, so growth is in local currency). | Value model uses manual overrides from overrides.csv: fcfm,g,late,rev0.",,desk_fetch
 HYNIX,name,SK hynix Inc.,,Yahoo / SEC
 HYNIX,sector,Technology,,Yahoo
 HYNIX,industry,Semiconductors,,Yahoo
 HYNIX,currency,KRW,,Yahoo
-HYNIX,price_snapshot,930.620979,2026-11-30,Yahoo Finance (delayed ~15 min)
+HYNIX,price_snapshot,949.882435,2026-12-01,Yahoo Finance (delayed ~15 min)
 HYNIX,shares_out,705173324,,SEC cover / Yahoo
-HYNIX,market_cap,656249088977.0269,2026-11-30,price x shares
+HYNIX,market_cap,669831754365.8124,2026-12-01,price x shares
 HYNIX,last_fiscal_year_end,2025-12-31,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
 HYNIX,years_of_history,4,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
-HYNIX,revenue_ttm,202627986929.26154,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
-HYNIX,net_income_ttm,142116872794.1651,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
-HYNIX,fcf_ttm,92001873067.70822,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
-HYNIX,cfo_ttm,125258461609.41,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
-HYNIX,capex_ttm,33256588541.701786,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
+HYNIX,revenue_ttm,203046544466.62967,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
+HYNIX,net_income_ttm,142410435836.45084,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
+HYNIX,fcf_ttm,92191916299.18898,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
+HYNIX,cfo_ttm,125517201154.82167,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
+HYNIX,capex_ttm,33325284855.632694,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
 HYNIX,sbc_ttm,,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
-HYNIX,fcf_5y_avg,5352200237.737998,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
-HYNIX,fcf_10y_avg,5352200237.737998,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
-HYNIX,net_income_5y_avg,10499597655.907564,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
+HYNIX,fcf_5y_avg,5363255984.700489,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
+HYNIX,fcf_10y_avg,5363255984.700489,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
+HYNIX,net_income_5y_avg,10521286099.862482,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
 HYNIX,gross_margin_ttm,0.816449,2026-09-30,Yahoo Finance trailing 12 months (newer than SEC XBRL)
 HYNIX,gross_margin_5y,0.354734,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
 HYNIX,gross_margin_10y,0.354734,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
@@ -1505,11 +1505,11 @@ HYNIX,revenue_cagr_10y,,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC 
 HYNIX,roic_ttm,6.556041,2026-09-30,TTM op. income x (1-21%) / latest invested capital
 HYNIX,roic_last_fy,0.286098,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
 HYNIX,roic_5y_avg,0.12082,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
-HYNIX,cash_and_st_investments,86114374236.26709,2026-09-30,Yahoo latest quarter (cash incl. short-term investments; SEC balance sheet older)
-HYNIX,total_debt,13637893780.792236,2026-09-30,Yahoo latest quarter (cash incl. short-term investments; SEC balance sheet older)
-HYNIX,net_cash,72476480455.47485,2026-09-30,Yahoo latest quarter (cash incl. short-term investments; SEC balance sheet older)
-HYNIX,net_cash_per_share,102.77825,2026-09-30,net cash / shares
-HYNIX,enterprise_value,583772608521.552,2026-09-30,mcap + debt - cash
+HYNIX,cash_and_st_investments,86292255983.7915,2026-09-30,Yahoo latest quarter (cash incl. short-term investments; SEC balance sheet older)
+HYNIX,total_debt,13666064831.209717,2026-09-30,Yahoo latest quarter (cash incl. short-term investments; SEC balance sheet older)
+HYNIX,net_cash,72626191152.58179,2026-09-30,Yahoo latest quarter (cash incl. short-term investments; SEC balance sheet older)
+HYNIX,net_cash_per_share,102.990554,2026-09-30,net cash / shares
+HYNIX,enterprise_value,597205563213.2306,2026-09-30,mcap + debt - cash
 HYNIX,current_ratio,,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
 HYNIX,share_count_change_5y_total,,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
 HYNIX,share_count_change_per_yr_5y,0.011089,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
@@ -1518,17 +1518,17 @@ HYNIX,dividends_paid_ttm,0,2026-09-30,Yahoo Finance trailing 12 months (newer th
 HYNIX,dividends_paid_5y,0,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
 HYNIX,buybacks_5y,0,2025-12-31,Yahoo Finance fundamentals (fallback: no SEC XBRL)
 HYNIX,dividend_yield,0.0,2026-09-30,TTM dividends / mcap
-HYNIX,pe_ttm,4.617672,2026-11-30,computed
-HYNIX,pe_5y_avg_earnings,62.502308,2026-11-30,computed
-HYNIX,pe_forward,2.36745,2026-11-30,computed
-HYNIX,ps_ttm,3.238689,2026-11-30,computed
-HYNIX,ev_sales,2.881007,2026-11-30,computed
-HYNIX,pfcf_ttm,7.132997,2026-11-30,computed
-HYNIX,pfcf_5y_avg,122.612955,2026-11-30,computed
+HYNIX,pe_ttm,4.70353,2026-12-01,computed
+HYNIX,pe_5y_avg_earnings,63.664437,2026-12-01,computed
+HYNIX,pe_forward,2.40578,2026-12-01,computed
+HYNIX,ps_ttm,3.298907,2026-12-01,computed
+HYNIX,ev_sales,2.941225,2026-12-01,computed
+HYNIX,pfcf_ttm,7.265624,2026-12-01,computed
+HYNIX,pfcf_5y_avg,124.892744,2026-12-01,computed
 HYNIX,piotroski_f,,2025-12-31,"Piotroski 2000, 0/9 tests computable"
 HYNIX,altman_z,,2025-12-31,Altman 1968 original weights
 HYNIX,beneish_m,,2025-12-31,Beneish 1999 8-var; 0 index(es) missing set to 1.0
-HYNIX,p1_pe_5y,62.502308,2025-12-31,8 Pillars input (below 22.5)
+HYNIX,p1_pe_5y,63.664437,2025-12-31,8 Pillars input (below 22.5)
 HYNIX,p1_pe_5y_pass,FAIL,2025-12-31,8 Pillars
 HYNIX,p2_roic_5y,0.12082,2025-12-31,8 Pillars input (above 0.09)
 HYNIX,p2_roic_5y_pass,PASS,2025-12-31,8 Pillars
@@ -1542,31 +1542,31 @@ HYNIX,p6_rev_growth_5y,,2025-12-31,8 Pillars input (above 0.0)
 HYNIX,p6_rev_growth_5y_pass,n/a,2025-12-31,8 Pillars
 HYNIX,p7_ltliab_over_fcf5,,2025-12-31,8 Pillars input (below 5)
 HYNIX,p7_ltliab_over_fcf5_pass,n/a,2025-12-31,8 Pillars
-HYNIX,p8_pfcf_5y,122.612955,2025-12-31,8 Pillars input (below 22.5)
+HYNIX,p8_pfcf_5y,124.892744,2025-12-31,8 Pillars input (below 22.5)
 HYNIX,p8_pfcf_5y_pass,FAIL,2025-12-31,8 Pillars
 HYNIX,pillars_passed,1/3,2025-12-31,8 Pillars (computable)
-HYNIX,eps_est_current_fy,270.540434,2026-12-31,Yahoo earningsTrend
-HYNIX,eps_est_next_fy,404.464466,2026-12-31,Yahoo earningsTrend
-HYNIX,eps_growth_current_fy,4.9565,2026-12-31,Yahoo earningsTrend
-HYNIX,eps_growth_next_fy,0.495,2026-12-31,Yahoo earningsTrend
-HYNIX,revenue_est_current_fy,274537155858.12662,2026-12-31,Yahoo earningsTrend
-HYNIX,revenue_est_next_fy,441342773450.9784,2026-12-31,Yahoo earningsTrend
-HYNIX,revenue_growth_current_fy,2.7564,2026-12-31,Yahoo earningsTrend
-HYNIX,revenue_growth_next_fy,0.6076,2026-12-31,Yahoo earningsTrend
-HYNIX,analyst_target_mean,2224.727465,2026-12-31,Yahoo earningsTrend
+HYNIX,eps_est_current_fy,270.701341,2026-12-31,Yahoo earningsTrend
+HYNIX,eps_est_next_fy,405.949786,2026-12-31,Yahoo earningsTrend
+HYNIX,eps_growth_current_fy,4.9478,2026-12-31,Yahoo earningsTrend
+HYNIX,eps_growth_next_fy,0.4996,2026-12-31,Yahoo earningsTrend
+HYNIX,revenue_est_current_fy,275132178063.20294,2026-12-31,Yahoo earningsTrend
+HYNIX,revenue_est_next_fy,441993364948.4693,2026-12-31,Yahoo earningsTrend
+HYNIX,revenue_growth_current_fy,2.7568,2026-12-31,Yahoo earningsTrend
+HYNIX,revenue_growth_next_fy,0.6065,2026-12-31,Yahoo earningsTrend
+HYNIX,analyst_target_mean,2184.863791,2026-12-31,Yahoo earningsTrend
 HYNIX,analyst_count,39,2026-12-31,Yahoo earningsTrend
 HYNIX,next_earnings_date,2027-01-27,,Yahoo calendar (estimated)
 HYNIX,ex_dividend_date,2026-11-27,,Yahoo calendar
 HYNIX,institutional_pct,0.40116,,Yahoo Finance (13F filings via Yahoo)
 HYNIX,insider_pct,0.20849,,Yahoo Finance (13F filings via Yahoo)
 HYNIX,short_pct_float,,,Yahoo (FINRA)
-HYNIX,px_hi52,2196.024767,2026-11-30,Yahoo daily closes
-HYNIX,px_lo52,390.454558,2026-11-30,Yahoo daily closes
-HYNIX,px_ath,2196.024767,2026-11-30,Yahoo daily closes
-HYNIX,px_ma50,1061.088473,2026-11-30,Yahoo daily closes
-HYNIX,px_ma200,1156.031373,2026-11-30,Yahoo daily closes
-HYNIX,px_ret30,-0.127645,2026-11-30,Yahoo daily closes
-HYNIX,px_cagr5,0.605397,2026-11-30,Yahoo daily closes
+HYNIX,px_hi52,2200.560975,2026-12-01,Yahoo daily closes
+HYNIX,px_lo52,391.261098,2026-12-01,Yahoo daily closes
+HYNIX,px_ath,2200.560975,2026-12-01,Yahoo daily closes
+HYNIX,px_ma50,1055.756633,2026-12-01,Yahoo daily closes
+HYNIX,px_ma200,1159.776299,2026-12-01,Yahoo daily closes
+HYNIX,px_ret30,-0.111425,2026-12-01,Yahoo daily closes
+HYNIX,px_cagr5,0.616937,2026-12-01,Yahoo daily closes
 HYNIX,g_cash_debt_score,5.0,2025-12-31,workbook Thresholds ladder (1-5)
 HYNIX,g_cash_debt_grade,A,2025-12-31,A>=4.5 B>=3.75 C>=3 D>=2
 HYNIX,g_revenue_margin_score,5.0,2025-12-31,workbook Thresholds ladder (1-5)
@@ -1595,30 +1595,30 @@ HYNIX,vm_low_rev_growth,0.03,2025-12-31,Value Model suggestion
 HYNIX,vm_low_fcf_margin,0.08,2025-12-31,Value Model suggestion
 HYNIX,vm_low_exit_pfcf,10.0,2025-12-31,Value Model suggestion
 HYNIX,vm_low_share_change,0.01,2025-12-31,Value Model suggestion
-HYNIX,vm_low_rev_y10,272315070547.7613,2025-12-31,Value Model suggestion
-HYNIX,vm_low_fair_value,215.630666,2025-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
+HYNIX,vm_low_rev_y10,272877576877.92825,2025-12-31,Value Model suggestion
+HYNIX,vm_low_fair_value,216.076082,2025-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
 HYNIX,vm_mid_rev_growth,0.05,2025-12-31,Value Model suggestion
 HYNIX,vm_mid_fcf_margin,0.12,2025-12-31,Value Model suggestion
 HYNIX,vm_mid_exit_pfcf,12.0,2025-12-31,Value Model suggestion
 HYNIX,vm_mid_share_change,0,2025-12-31,Value Model suggestion
-HYNIX,vm_mid_rev_y10,330059639143.8039,2025-12-31,Value Model suggestion
-HYNIX,vm_mid_fair_value,374.746274,2025-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
+HYNIX,vm_mid_rev_y10,330741425267.42004,2025-12-31,Value Model suggestion
+HYNIX,vm_mid_fair_value,375.520367,2025-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
 HYNIX,vm_high_rev_growth,0.08,2025-12-31,Value Model suggestion
 HYNIX,vm_high_fcf_margin,0.18,2025-12-31,Value Model suggestion
 HYNIX,vm_high_exit_pfcf,14.0,2025-12-31,Value Model suggestion
 HYNIX,vm_high_share_change,-0.005,2025-12-31,Value Model suggestion
-HYNIX,vm_high_rev_y10,437458626128.64655,2025-12-31,Value Model suggestion
-HYNIX,vm_high_fair_value,766.016633,2025-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
-HYNIX,price_vs_mid_fv,1.483336,2026-11-30,price / mid fair value - 1
+HYNIX,vm_high_rev_y10,438362260458.86755,2025-12-31,Value Model suggestion
+HYNIX,vm_high_fair_value,767.598951,2025-12-31,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
+HYNIX,price_vs_mid_fv,1.52951,2026-12-01,price / mid fair value - 1
 HYNIX,loss_maker_placeholder_margins,No,2025-12-31,Value Model
-HYNIX,data_flags,"No SEC XBRL annual data: using Yahoo fallbacks (4-5 years at most). | Only 4 usable fiscal years: 5/10-year averages are thin or n/a. | TTM figures from Yahoo (as of 2026-09-30); SEC XBRL TTM was older (none). | Converted to USD at today's rate: statements KRW->USD x0.000752321, price KRW->USD x0.000752321 (history at today's rate, so growth is in local currency). | Data symbol 000660.KS (Yahoo); no SEC filings: THIN DATA (about 4 yrs, Yahoo fundamentals only). | Value model uses manual overrides from overrides.csv: fcfm,g,late,mult.",,desk_fetch
+HYNIX,data_flags,"No SEC XBRL annual data: using Yahoo fallbacks (4-5 years at most). | Only 4 usable fiscal years: 5/10-year averages are thin or n/a. | TTM figures from Yahoo (as of 2026-09-30); SEC XBRL TTM was older (none). | Converted to USD at today's rate: statements KRW->USD x0.000753875, price KRW->USD x0.000753875 (history at today's rate, so growth is in local currency). | Data symbol 000660.KS (Yahoo); no SEC filings: THIN DATA (about 4 yrs, Yahoo fundamentals only). | Value model uses manual overrides from overrides.csv: fcfm,g,late,mult.",,desk_fetch
 SNDK,name,Sandisk Corporation,,Yahoo / SEC
 SNDK,sector,Technology,,Yahoo
 SNDK,industry,Computer Hardware,,Yahoo
 SNDK,currency,USD,,Yahoo
-SNDK,price_snapshot,85.36,2026-11-27,Yahoo Finance (delayed ~15 min)
-SNDK,shares_out,1138314868.603561,,SEC cover / Yahoo
-SNDK,market_cap,97166557184.0,2026-11-27,price x shares
+SNDK,price_snapshot,89.83,2026-11-30,Yahoo Finance (delayed ~15 min)
+SNDK,shares_out,1138314923.388623,,SEC cover / Yahoo
+SNDK,market_cap,102254829568.0,2026-11-30,price x shares
 SNDK,last_fiscal_year_end,2026-07-03,2026-07-03,SEC EDGAR companyfacts (XBRL)
 SNDK,years_of_history,4,2026-07-03,SEC EDGAR companyfacts (XBRL)
 SNDK,revenue_ttm,28971000000,2026-10-02,SEC 10-Q roll-forward (last FY + YTD - prior YTD)
@@ -1651,8 +1651,8 @@ SNDK,roic_5y_avg,0.174864,2026-07-03,SEC EDGAR companyfacts (XBRL)
 SNDK,cash_and_st_investments,5136000000,2026-10-02,SEC latest balance sheet
 SNDK,total_debt,0,2026-10-02,SEC latest balance sheet
 SNDK,net_cash,5136000000,2026-10-02,SEC latest balance sheet
-SNDK,net_cash_per_share,4.511933,2026-10-02,net cash / shares
-SNDK,enterprise_value,92030557184.0,2026-10-02,mcap + debt - cash
+SNDK,net_cash_per_share,4.511932,2026-10-02,net cash / shares
+SNDK,enterprise_value,97118829568.0,2026-10-02,mcap + debt - cash
 SNDK,current_ratio,2.289912,2026-07-03,SEC EDGAR companyfacts (XBRL)
 SNDK,share_count_change_5y_total,,2026-07-03,SEC EDGAR companyfacts (XBRL)
 SNDK,share_count_change_per_yr_5y,0.022479,2026-07-03,SEC EDGAR companyfacts (XBRL)
@@ -1661,17 +1661,17 @@ SNDK,dividends_paid_ttm,0,2026-10-02,SEC 10-Q roll-forward (last FY + YTD - prio
 SNDK,dividends_paid_5y,0,2026-07-03,SEC EDGAR companyfacts (XBRL)
 SNDK,buybacks_5y,4524000000,2026-07-03,SEC EDGAR companyfacts (XBRL)
 SNDK,dividend_yield,0.0,2026-10-02,TTM dividends / mcap
-SNDK,pe_ttm,5.002912,2026-11-27,computed
-SNDK,pe_5y_avg_earnings,55.706784,2026-11-27,computed
-SNDK,pe_forward,2.706543,2026-11-27,computed
-SNDK,ps_ttm,3.353925,2026-11-27,computed
-SNDK,ev_sales,3.176644,2026-11-27,computed
-SNDK,pfcf_ttm,5.59554,2026-11-27,computed
-SNDK,pfcf_5y_avg,38.995307,2026-11-27,computed
+SNDK,pe_ttm,5.264897,2026-11-30,computed
+SNDK,pe_5y_avg_earnings,58.623953,2026-11-30,computed
+SNDK,pe_forward,2.862139,2026-11-30,computed
+SNDK,ps_ttm,3.529558,2026-11-30,computed
+SNDK,ev_sales,3.352277,2026-11-30,computed
+SNDK,pfcf_ttm,5.888559,2026-11-30,computed
+SNDK,pfcf_5y_avg,41.037355,2026-11-30,computed
 SNDK,piotroski_f,7,2026-07-03,"Piotroski 2000, 9/9 tests computable"
-SNDK,altman_z,12.310382,2026-07-03,Altman 1968 original weights
+SNDK,altman_z,12.76127,2026-07-03,Altman 1968 original weights
 SNDK,beneish_m,-0.728879,2026-07-03,Beneish 1999 8-var; 0 index(es) missing set to 1.0
-SNDK,p1_pe_5y,55.706784,2026-07-03,8 Pillars input (below 22.5)
+SNDK,p1_pe_5y,58.623953,2026-07-03,8 Pillars input (below 22.5)
 SNDK,p1_pe_5y_pass,FAIL,2026-07-03,8 Pillars
 SNDK,p2_roic_5y,0.174864,2026-07-03,8 Pillars input (above 0.09)
 SNDK,p2_roic_5y_pass,PASS,2026-07-03,8 Pillars
@@ -1685,20 +1685,20 @@ SNDK,p6_rev_growth_5y,,2026-07-03,8 Pillars input (above 0.0)
 SNDK,p6_rev_growth_5y_pass,n/a,2026-07-03,8 Pillars
 SNDK,p7_ltliab_over_fcf5,0.477576,2026-07-03,8 Pillars input (below 5)
 SNDK,p7_ltliab_over_fcf5_pass,PASS,2026-07-03,8 Pillars
-SNDK,p8_pfcf_5y,38.995307,2026-07-03,8 Pillars input (below 22.5)
+SNDK,p8_pfcf_5y,41.037355,2026-07-03,8 Pillars input (below 22.5)
 SNDK,p8_pfcf_5y_pass,FAIL,2026-07-03,8 Pillars
 SNDK,pillars_passed,2/4,2026-07-03,8 Pillars (computable)
-SNDK,eps_est_current_fy,28.46824,2027-06-30,Yahoo earningsTrend
-SNDK,eps_est_next_fy,35.79245,2027-06-30,Yahoo earningsTrend
-SNDK,eps_growth_current_fy,2.2131,2027-06-30,Yahoo earningsTrend
-SNDK,eps_growth_next_fy,0.2573,2027-06-30,Yahoo earningsTrend
-SNDK,revenue_est_current_fy,49573915650,2027-06-30,Yahoo earningsTrend
-SNDK,revenue_est_next_fy,61188952670,2027-06-30,Yahoo earningsTrend
-SNDK,revenue_growth_current_fy,1.4483,2027-06-30,Yahoo earningsTrend
-SNDK,revenue_growth_next_fy,0.2343,2027-06-30,Yahoo earningsTrend
-SNDK,analyst_target_mean,244.95833,2027-06-30,Yahoo earningsTrend
+SNDK,eps_est_current_fy,28.39752,2027-06-30,Yahoo earningsTrend
+SNDK,eps_est_next_fy,35.4797,2027-06-30,Yahoo earningsTrend
+SNDK,eps_growth_current_fy,2.2051,2027-06-30,Yahoo earningsTrend
+SNDK,eps_growth_next_fy,0.2494,2027-06-30,Yahoo earningsTrend
+SNDK,revenue_est_current_fy,49355270110,2027-06-30,Yahoo earningsTrend
+SNDK,revenue_est_next_fy,60517624370,2027-06-30,Yahoo earningsTrend
+SNDK,revenue_growth_current_fy,1.4375,2027-06-30,Yahoo earningsTrend
+SNDK,revenue_growth_next_fy,0.2262,2027-06-30,Yahoo earningsTrend
+SNDK,analyst_target_mean,238.91667,2027-06-30,Yahoo earningsTrend
 SNDK,analyst_count,24,2027-06-30,Yahoo earningsTrend
-SNDK,next_earnings_date,2027-02-15,,Yahoo calendar (estimated)
+SNDK,next_earnings_date,2027-02-10,,Yahoo calendar (estimated)
 SNDK,ex_dividend_date,,,Yahoo calendar
 SNDK,institutional_pct,0.76905,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 SNDK,insider_pct,0.0109,2026-09-30,Yahoo Finance (13F filings via Yahoo)
@@ -1759,29 +1759,29 @@ SNDK,vm_low_fcf_margin,0.08173,2026-07-03,Value Model suggestion
 SNDK,vm_low_exit_pfcf,14,2026-07-03,Value Model suggestion
 SNDK,vm_low_share_change,0.01,2026-07-03,Value Model suggestion
 SNDK,vm_low_rev_y10,59710145387.47385,2026-07-03,Value Model suggestion
-SNDK,vm_low_fair_value,26.436836,2026-07-03,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
+SNDK,vm_low_fair_value,26.436835,2026-07-03,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
 SNDK,vm_mid_rev_growth,0.1125,2026-07-03,Value Model suggestion
 SNDK,vm_mid_fcf_margin,0.08173,2026-07-03,Value Model suggestion
 SNDK,vm_mid_exit_pfcf,17,2026-07-03,Value Model suggestion
 SNDK,vm_mid_share_change,0,2026-07-03,Value Model suggestion
 SNDK,vm_mid_rev_y10,84132478394.64346,2026-07-03,Value Model suggestion
-SNDK,vm_mid_fair_value,45.94889,2026-07-03,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
+SNDK,vm_mid_fair_value,45.948888,2026-07-03,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
 SNDK,vm_high_rev_growth,0.15,2026-07-03,Value Model suggestion
 SNDK,vm_high_fcf_margin,0.102162,2026-07-03,Value Model suggestion
 SNDK,vm_high_exit_pfcf,20,2026-07-03,Value Model suggestion
 SNDK,vm_high_share_change,-0.005,2026-07-03,Value Model suggestion
 SNDK,vm_high_rev_y10,117203853161.19377,2026-07-03,Value Model suggestion
-SNDK,vm_high_fair_value,93.765657,2026-07-03,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
-SNDK,price_vs_mid_fv,0.857716,2026-11-27,price / mid fair value - 1
+SNDK,vm_high_fair_value,93.765653,2026-07-03,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
+SNDK,price_vs_mid_fv,0.954998,2026-11-30,price / mid fair value - 1
 SNDK,loss_maker_placeholder_margins,No,2026-07-03,Value Model
 SNDK,data_flags,Only 4 fiscal years of history: 5/10-year averages are thin or n/a. | Share count taken from Yahoo market cap ÷ price (SEC cover count looked stale or partial).,,desk_fetch
 INTC,name,Intel Corporation,,Yahoo / SEC
 INTC,sector,Technology,,Yahoo
 INTC,industry,Semiconductors,,Yahoo
 INTC,currency,USD,,Yahoo
-INTC,price_snapshot,57.4,2026-11-27,Yahoo Finance (delayed ~15 min)
+INTC,price_snapshot,59.2,2026-11-30,Yahoo Finance (delayed ~15 min)
 INTC,shares_out,5315000000,,SEC cover / Yahoo
-INTC,market_cap,305081000000.0,2026-11-27,price x shares
+INTC,market_cap,314648000000.0,2026-11-30,price x shares
 INTC,last_fiscal_year_end,2025-12-27,2025-12-27,SEC EDGAR companyfacts (XBRL)
 INTC,years_of_history,11,2025-12-27,SEC EDGAR companyfacts (XBRL)
 INTC,revenue_ttm,59892000000,2026-09-26,SEC 10-Q roll-forward (last FY + YTD - prior YTD)
@@ -1815,7 +1815,7 @@ INTC,cash_and_st_investments,54005000000,2026-09-26,SEC latest balance sheet
 INTC,total_debt,50134000000,2026-09-26,SEC latest balance sheet
 INTC,net_cash,3871000000,2026-09-26,SEC latest balance sheet
 INTC,net_cash_per_share,0.728316,2026-09-26,net cash / shares
-INTC,enterprise_value,301210000000.0,2026-09-26,mcap + debt - cash
+INTC,enterprise_value,310777000000.0,2026-09-26,mcap + debt - cash
 INTC,current_ratio,2.017039,2025-12-27,SEC EDGAR companyfacts (XBRL)
 INTC,share_count_change_5y_total,0.070416,2025-12-27,SEC EDGAR companyfacts (XBRL)
 INTC,share_count_change_per_yr_5y,0.013702,2025-12-27,SEC EDGAR companyfacts (XBRL)
@@ -1824,17 +1824,17 @@ INTC,dividends_paid_ttm,0,2026-09-26,SEC 10-Q roll-forward (last FY + YTD - prio
 INTC,dividends_paid_5y,16328000000,2025-12-27,SEC EDGAR companyfacts (XBRL)
 INTC,buybacks_5y,2415000000,2025-12-27,SEC EDGAR companyfacts (XBRL)
 INTC,dividend_yield,0.0,2026-09-26,TTM dividends / mcap
-INTC,pe_ttm,,2026-11-27,computed
-INTC,pe_5y_avg_earnings,144.615567,2026-11-27,computed
-INTC,pe_forward,32.565671,2026-11-27,computed
-INTC,ps_ttm,5.093852,2026-11-27,computed
-INTC,ev_sales,5.029219,2026-11-27,computed
-INTC,pfcf_ttm,80.966295,2026-11-27,computed
-INTC,pfcf_5y_avg,,2026-11-27,computed
+INTC,pe_ttm,,2026-11-30,computed
+INTC,pe_5y_avg_earnings,149.15055,2026-11-30,computed
+INTC,pe_forward,33.571105,2026-11-30,computed
+INTC,ps_ttm,5.25359,2026-11-30,computed
+INTC,ev_sales,5.188957,2026-11-30,computed
+INTC,pfcf_ttm,83.505308,2026-11-30,computed
+INTC,pfcf_5y_avg,,2026-11-30,computed
 INTC,piotroski_f,6,2025-12-27,"Piotroski 2000, 9/9 tests computable"
-INTC,altman_z,2.606257,2025-12-27,Altman 1968 original weights
+INTC,altman_z,2.665344,2025-12-27,Altman 1968 original weights
 INTC,beneish_m,-2.586118,2025-12-27,Beneish 1999 8-var; 2 index(es) missing set to 1.0
-INTC,p1_pe_5y,144.615567,2025-12-27,8 Pillars input (below 22.5)
+INTC,p1_pe_5y,149.15055,2025-12-27,8 Pillars input (below 22.5)
 INTC,p1_pe_5y_pass,FAIL,2025-12-27,8 Pillars
 INTC,p2_roic_5y,0.02168,2025-12-27,8 Pillars input (above 0.09)
 INTC,p2_roic_5y_pass,FAIL,2025-12-27,8 Pillars
@@ -1856,12 +1856,12 @@ INTC,eps_est_next_fy,1.78829,2026-12-31,Yahoo earningsTrend
 INTC,eps_growth_current_fy,2.5374,2026-12-31,Yahoo earningsTrend
 INTC,eps_growth_next_fy,0.2037,2026-12-31,Yahoo earningsTrend
 INTC,revenue_est_current_fy,61721308040,2026-12-31,Yahoo earningsTrend
-INTC,revenue_est_next_fy,69075302740,2026-12-31,Yahoo earningsTrend
+INTC,revenue_est_next_fy,69075196360,2026-12-31,Yahoo earningsTrend
 INTC,revenue_growth_current_fy,0.1678,2026-12-31,Yahoo earningsTrend
 INTC,revenue_growth_next_fy,0.1191,2026-12-31,Yahoo earningsTrend
-INTC,analyst_target_mean,89.90698,2026-12-31,Yahoo earningsTrend
+INTC,analyst_target_mean,89.2093,2026-12-31,Yahoo earningsTrend
 INTC,analyst_count,43,2026-12-31,Yahoo earningsTrend
-INTC,next_earnings_date,2027-01-28,,Yahoo calendar (estimated)
+INTC,next_earnings_date,2027-01-28,,Yahoo calendar
 INTC,ex_dividend_date,2024-08-07,,Yahoo calendar
 INTC,institutional_pct,0.69055,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 INTC,insider_pct,0.12909,2026-09-30,Yahoo Finance (13F filings via Yahoo)
@@ -1886,13 +1886,13 @@ INTC,holder_9_pct,0.0187,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 INTC,holder_10_name,Softbank Group Corporation,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 INTC,holder_10_pct,0.0164,2026-09-30,Yahoo Finance (13F filings via Yahoo)
 INTC,short_pct_float,0.032,2026-11-13,Yahoo (FINRA)
-INTC,px_hi52,140.940002,2026-11-27,Yahoo daily closes
-INTC,px_lo52,36.049999,2026-11-27,Yahoo daily closes
-INTC,px_ath,140.940002,2026-11-27,Yahoo daily closes
-INTC,px_ma50,86.6672,2026-11-27,Yahoo daily closes
-INTC,px_ma200,87.7043,2026-11-27,Yahoo daily closes
-INTC,px_ret30,-0.399142,2026-11-27,Yahoo daily closes
-INTC,px_cagr5,0.03308,2026-11-27,Yahoo daily closes
+INTC,px_hi52,140.940002,2026-11-30,Yahoo daily closes
+INTC,px_lo52,36.049999,2026-11-30,Yahoo daily closes
+INTC,px_ath,140.940002,2026-11-30,Yahoo daily closes
+INTC,px_ma50,85.6792,2026-11-30,Yahoo daily closes
+INTC,px_ma200,87.7679,2026-11-30,Yahoo daily closes
+INTC,px_ret30,-0.099757,2026-11-30,Yahoo daily closes
+INTC,px_cagr5,0.034357,2026-11-30,Yahoo daily closes
 INTC,g_cash_debt_score,5.0,2025-12-27,workbook Thresholds ladder (1-5)
 INTC,g_cash_debt_grade,A,2025-12-27,A>=4.5 B>=3.75 C>=3 D>=2
 INTC,g_revenue_margin_score,0.5,2025-12-27,workbook Thresholds ladder (1-5)
@@ -1935,6 +1935,6 @@ INTC,vm_high_exit_pfcf,14,2025-12-27,Value Model suggestion
 INTC,vm_high_share_change,0.008702,2025-12-27,Value Model suggestion
 INTC,vm_high_rev_y10,59892000000,2025-12-27,Value Model suggestion
 INTC,vm_high_fair_value,9.484458,2025-12-27,"10y FCF x exit multiple, discounted at 9.5%, + net cash/share"
-INTC,price_vs_mid_fv,8.134128,2026-11-27,price / mid fair value - 1
+INTC,price_vs_mid_fv,8.420564,2026-11-30,price / mid fair value - 1
 INTC,loss_maker_placeholder_margins,Yes,2025-12-27,Value Model
 INTC,data_flags,,,desk_fetch
